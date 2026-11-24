@@ -1,0 +1,4 @@
+=== N2 Exp3 strong-scaling sweep starting at Wed Nov 18 18:25:46 UTC 2026 ===
+Commit: 
+GPU: NVIDIA A100-SXM4-40GB
+=== N2 STRONG SCALING SWEEP COMPLETE at Wed Nov 18 19:36:43 UTC 2026 ===

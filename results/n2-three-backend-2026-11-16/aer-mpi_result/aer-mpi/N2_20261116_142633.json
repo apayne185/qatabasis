@@ -1,0 +1,16 @@
+{
+  "baseline_backend": "aer-mpi",
+  "device": "gpu-aer-blocking",
+  "blocking_qubits": 18,
+  "molecule": "N2",
+  "num_qubits": 20,
+  "num_pauli": 2951,
+  "num_params": 160,
+  "max_iters": 50,
+  "iters_completed": 50,
+  "seed": 42,
+  "wall_seconds": 115.12590663200012,
+  "wall_per_iter": 2.3025181326400026,
+  "energy_ha": -110.83388275789994,
+  "fci_ha": -107.64818429172539
+}

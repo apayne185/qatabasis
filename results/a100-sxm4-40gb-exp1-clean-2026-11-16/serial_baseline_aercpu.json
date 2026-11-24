@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-11-16T19:29:14.193363",
+  "backend": "serial_baseline",
+  "git_commit": "unknown",
+  "gpu_name": "",
+  "gpu_class": "",
+  "hostname": "",
+  "precision": "auto",
+  "cuda_build": true,
+  "mpi_thread_level": null,
+  "gpu_sv_available": null,
+  "mpi_ranks": 1,
+  "gpu": false,
+  "mode": "serial_aercpu",
+  "molecules": {
+    "N2": {
+      "42": {
+        "energy": -107.20615798639105,
+        "fci": -107.6481842917255,
+        "wall_time": 3603.8289026639995,
+        "iterations": 1280,
+        "best_iter": 67,
+        "num_qubits": 20,
+        "num_pauli": 2951,
+        "num_params": 160,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    }
+  },
+  "partial": false
+}

@@ -1,0 +1,15 @@
+{
+  "baseline_backend": "hpchybrid",
+  "device": "gpu-custatevec",
+  "molecule": "BeH2",
+  "num_qubits": 14,
+  "num_pauli": 666,
+  "num_params": 112,
+  "max_iters": 100,
+  "iters_completed": 100,
+  "seed": 42,
+  "wall_seconds": 2.5534224479997647,
+  "wall_per_iter": 0.025534224479997647,
+  "energy_ha": -14.593931179926194,
+  "fci_ha": -15.595117562572957
+}

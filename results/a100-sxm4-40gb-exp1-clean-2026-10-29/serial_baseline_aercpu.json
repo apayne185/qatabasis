@@ -1,0 +1,358 @@
+{
+  "timestamp": "2026-10-29T16:31:06.270804",
+  "backend": "serial_baseline",
+  "git_commit": "unknown",
+  "gpu_name": "",
+  "gpu_class": "",
+  "hostname": "",
+  "precision": "auto",
+  "cuda_build": true,
+  "mpi_thread_level": null,
+  "gpu_sv_available": null,
+  "mpi_ranks": 1,
+  "gpu": false,
+  "mode": "serial_aercpu",
+  "molecules": {
+    "H2": {
+      "42": {
+        "energy": -1.134895749429607,
+        "fci": -1.1372838344885023,
+        "wall_time": 0.7610230120001233,
+        "iterations": 200,
+        "best_iter": 126,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "num_params": 24,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "43": {
+        "energy": -1.125273388980168,
+        "fci": -1.1372838344885023,
+        "wall_time": 0.7517331120000108,
+        "iterations": 200,
+        "best_iter": 121,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "num_params": 24,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "44": {
+        "energy": -1.1371291174012805,
+        "fci": -1.1372838344885023,
+        "wall_time": 0.7564259759999459,
+        "iterations": 200,
+        "best_iter": 133,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "num_params": 24,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "45": {
+        "energy": -1.136826622176779,
+        "fci": -1.1372838344885023,
+        "wall_time": 0.7548793779999414,
+        "iterations": 200,
+        "best_iter": 94,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "num_params": 24,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "46": {
+        "energy": -1.124553877477036,
+        "fci": -1.1372838344885023,
+        "wall_time": 0.7562636330001169,
+        "iterations": 200,
+        "best_iter": 133,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "num_params": 24,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    },
+    "LiH": {
+      "42": {
+        "energy": -7.546284429815142,
+        "fci": -7.882472287557171,
+        "wall_time": 62.35207787799982,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "43": {
+        "energy": -6.992640402224124,
+        "fci": -7.882472287557171,
+        "wall_time": 62.63471464999998,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "44": {
+        "energy": -7.504635021628763,
+        "fci": -7.882472287557171,
+        "wall_time": 62.408814398000004,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "45": {
+        "energy": -7.276512001515721,
+        "fci": -7.882472287557171,
+        "wall_time": 62.664676179000026,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "46": {
+        "energy": -7.043119559011194,
+        "fci": -7.882472287557171,
+        "wall_time": 61.75101992200007,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "47": {
+        "energy": -7.8818573063998745,
+        "fci": -7.882472287557171,
+        "wall_time": 62.2277773830001,
+        "iterations": 768,
+        "best_iter": 721,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "48": {
+        "energy": -7.2651457036263025,
+        "fci": -7.882472287557171,
+        "wall_time": 62.56119070999989,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "49": {
+        "energy": -7.78614414510397,
+        "fci": -7.882472287557171,
+        "wall_time": 61.747350247999975,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "50": {
+        "energy": -7.881250076529691,
+        "fci": -7.882472287557171,
+        "wall_time": 62.316972993000036,
+        "iterations": 768,
+        "best_iter": 470,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "51": {
+        "energy": -6.46738890047897,
+        "fci": -7.882472287557171,
+        "wall_time": 61.73959238499992,
+        "iterations": 768,
+        "best_iter": 768,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "num_params": 96,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    },
+    "BeH2": {
+      "42": {
+        "energy": -15.555709488547954,
+        "fci": -15.59511756257296,
+        "wall_time": 206.55796507699984,
+        "iterations": 896,
+        "best_iter": 261,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "43": {
+        "energy": -15.566410942231228,
+        "fci": -15.59511756257296,
+        "wall_time": 206.70765995700003,
+        "iterations": 896,
+        "best_iter": 152,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "44": {
+        "energy": -15.594372451816398,
+        "fci": -15.59511756257296,
+        "wall_time": 206.79956466299973,
+        "iterations": 896,
+        "best_iter": 257,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "45": {
+        "energy": -15.59426724187343,
+        "fci": -15.59511756257296,
+        "wall_time": 207.16080227700013,
+        "iterations": 896,
+        "best_iter": 236,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "46": {
+        "energy": -15.591693660461818,
+        "fci": -15.59511756257296,
+        "wall_time": 206.32580892700025,
+        "iterations": 896,
+        "best_iter": 332,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    },
+    "H2O": {
+      "42": {
+        "energy": -74.79212255015125,
+        "fci": -75.01243743249303,
+        "wall_time": 302.54764282800033,
+        "iterations": 896,
+        "best_iter": 37,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "43": {
+        "energy": -74.91611386754084,
+        "fci": -75.01243743249303,
+        "wall_time": 303.19197743199993,
+        "iterations": 896,
+        "best_iter": 115,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "44": {
+        "energy": -74.89932612129678,
+        "fci": -75.01243743249303,
+        "wall_time": 304.19886466800017,
+        "iterations": 896,
+        "best_iter": 68,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "45": {
+        "energy": -74.38758382374266,
+        "fci": -75.01243743249303,
+        "wall_time": 302.59313700099983,
+        "iterations": 896,
+        "best_iter": 85,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "46": {
+        "energy": -74.72792226428118,
+        "fci": -75.01243743249303,
+        "wall_time": 303.48122573399996,
+        "iterations": 896,
+        "best_iter": 86,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "num_params": 112,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    },
+    "NH3": {
+      "42": {
+        "energy": -54.96725813958265,
+        "fci": -55.5182700379827,
+        "wall_time": 839.4393523859999,
+        "iterations": 1024,
+        "best_iter": 49,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "num_params": 128,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "43": {
+        "energy": -55.46734082370431,
+        "fci": -55.5182700379827,
+        "wall_time": 800.5705104290009,
+        "iterations": 1024,
+        "best_iter": 92,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "num_params": 128,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "44": {
+        "energy": -55.10429277534675,
+        "fci": -55.5182700379827,
+        "wall_time": 819.864293355,
+        "iterations": 1024,
+        "best_iter": 71,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "num_params": 128,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "45": {
+        "energy": -55.45588712841658,
+        "fci": -55.5182700379827,
+        "wall_time": 776.5284952929997,
+        "iterations": 1024,
+        "best_iter": 80,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "num_params": 128,
+        "ansatz_tier": "hwe_adaptive"
+      },
+      "46": {
+        "energy": -55.22255171867509,
+        "fci": -55.5182700379827,
+        "wall_time": 906.3459100250002,
+        "iterations": 1024,
+        "best_iter": 74,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "num_params": 128,
+        "ansatz_tier": "hwe_adaptive"
+      }
+    }
+  },
+  "partial": false
+}

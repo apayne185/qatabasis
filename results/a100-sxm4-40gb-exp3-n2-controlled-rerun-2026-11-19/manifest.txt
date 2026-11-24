@@ -1,0 +1,5 @@
+=== N2 Exp3 controlled rerun starting at Thu Nov 19 18:01:13 UTC 2026 ===
+Commit: 
+GPU: NVIDIA A100-SXM4-40GB
+Instance: 150.136.42.198
+=== CONTROLLED RERUN COMPLETE at Thu Nov 19 20:08:20 UTC 2026 ===

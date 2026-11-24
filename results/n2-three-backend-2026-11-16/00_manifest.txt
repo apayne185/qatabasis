@@ -1,0 +1,5 @@
+=== N2 three-backend rerun starting at Mon Nov 16 14:23:15 UTC 2026 ===
+Commit: 1c61c6d68335204729cfa37c7937c3ea41cd974a
+GPU: NVIDIA A100-SXM4-40GB
+Host: 161-153-20-8
+=== ALL THREE BACKENDS COMPLETE at Mon Nov 16 14:26:34 UTC 2026 ===
