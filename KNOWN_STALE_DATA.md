@@ -52,6 +52,30 @@ an ansatz-parity bug (see `results/baseline_comparison_gpuexpect/lightning/READM
   `results/baseline_comparison_gpuexpect/lightning/*_20260921_*.json`.
 - Already corrected in the paper's `% FILE USED` block as of this writing.
 
+## 5. `results/a100-sxm4-40gb-exp3-POSTFIX-exp1-clean-2026-11-09-WRONGSCRIPT-DO-NOT-CITE/`
+
+Killed mid-run on 2026-11-09: the wrong script (`exp1_clean_sweep.py`,
+which only supports P=1/P=2 by design) was used for a P=4/P=8 rerun.
+Self-labeled in its own directory name; full incident writeup in
+`EXP2_EXP3_RERUN_STATUS_2026-11-09.md`'s "Experiment 3... NOT DONE, wrong
+script used" section.
+
+- **Do not cite.** Kept as a labeled record of the discarded attempt, not
+  for active cleanup.
+- **Correct replacement**: `results/a100-sxm4-40gb-exp3-local-test-run-2026-11-09/`.
+
+## 6. `results/a100-sxm4-40gb-exp3-sparsefix-exp1-clean-2026-11-03/`
+
+Its `distributed_P4.json`/`distributed_P8.json` pair predates the
+`max_qubits_fit` fix and shows a nonsensical regression at higher rank
+counts. Documented in `EXP2_EXP3_RERUN_STATUS_2026-11-09.md`: "This fully
+replaces the stale `distributed_P4.json`/`distributed_P8.json` pair in
+[this directory]... use the `-local-test-run-2026-11-09/` directory for
+all four rank counts going forward, not a mix of old and new files."
+
+- **Do not cite.**
+- **Correct replacement**: `results/a100-sxm4-40gb-exp3-local-test-run-2026-11-09/`.
+
 ## 4. Pre-existing: `results/baseline_comparison_gpuexpect/lightning/` (2026-09-01/03 batch)
 
 Ansatz-parity bug (`entanglement="linear"` instead of `"full"`, raw `reps`
