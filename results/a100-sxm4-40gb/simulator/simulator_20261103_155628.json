@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-11-03T15:56:48.209864",
+  "backend": "simulator",
+  "git_commit": "unknown",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "gpu_class": "datacenter",
+  "hostname": "f9b2cfb4b27b",
+  "precision": "fp64",
+  "cuda_build": true,
+  "mpi_thread_level": 3,
+  "gpu_sv_available": true,
+  "mpi_ranks": 2,
+  "gpu": true,
+  "seed": 42,
+  "molecules": {
+    "NH3": {
+      "energy": -47.60671819116472,
+      "unperturbed_energy": -47.71397576127568,
+      "tier": "hwe_adaptive",
+      "score": 0.5012134168046661,
+      "fci": -55.5182700379827,
+      "iters": 15,
+      "wall_time": 10.347867164000036,
+      "history": [
+        -3.0372634957747646,
+        -12.974336838695203,
+        -46.2738103649495,
+        -46.53729185272823,
+        -46.59372477799514,
+        -46.656830426307515,
+        -46.67560366920344,
+        -46.70882036549528,
+        -46.72650157309113,
+        -46.75642279039154,
+        -47.144844762738146,
+        -47.19811943752788,
+        -47.36286598819915,
+        -47.49709740087415,
+        -47.60671819116472
+      ]
+    }
+  },
+  "scaling": null,
+  "weak_scaling": null,
+  "finance": null
+}

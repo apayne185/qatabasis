@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-11-03T20:41:50.333449",
+  "backend": "simulator",
+  "git_commit": "unknown",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "gpu_class": "datacenter",
+  "hostname": "d6a3cf1ded77",
+  "precision": "fp64",
+  "cuda_build": true,
+  "mpi_thread_level": 3,
+  "gpu_sv_available": true,
+  "mpi_ranks": 2,
+  "gpu": true,
+  "mode": "distributed",
+  "molecules": {
+    "H2": {
+      "42": {
+        "energy": -1.134895749429608,
+        "fci": -1.1372838344885023,
+        "num_params": 24,
+        "num_qubits": 4,
+        "num_pauli": 15,
+        "tier": "hwe_adaptive",
+        "iters": 200,
+        "wall_time": 1.258163954000338
+      }
+    },
+    "LiH": {
+      "42": {
+        "energy": -7.546284429815152,
+        "fci": -7.882472287557178,
+        "num_params": 96,
+        "num_qubits": 12,
+        "num_pauli": 631,
+        "tier": "hwe_adaptive",
+        "iters": 768,
+        "wall_time": 14.469348473001446
+      }
+    },
+    "BeH2": {
+      "42": {
+        "energy": -15.555709488550598,
+        "fci": -15.595117562572957,
+        "num_params": 112,
+        "num_qubits": 14,
+        "num_pauli": 666,
+        "tier": "hwe_adaptive",
+        "iters": 896,
+        "wall_time": 22.769923460000427
+      }
+    },
+    "H2O": {
+      "42": {
+        "energy": -74.79212255015595,
+        "fci": -75.01243743249304,
+        "num_params": 112,
+        "num_qubits": 14,
+        "num_pauli": 1086,
+        "tier": "hwe_adaptive",
+        "iters": 896,
+        "wall_time": 24.455506922000495
+      }
+    },
+    "NH3": {
+      "42": {
+        "energy": -54.967258139590946,
+        "fci": -55.5182700379827,
+        "num_params": 128,
+        "num_qubits": 16,
+        "num_pauli": 3057,
+        "tier": "hwe_adaptive",
+        "iters": 1024,
+        "wall_time": 102.8891344850017
+      }
+    }
+  },
+  "partial": false
+}
