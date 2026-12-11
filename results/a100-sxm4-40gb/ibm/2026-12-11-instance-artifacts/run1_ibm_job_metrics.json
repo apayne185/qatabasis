@@ -1,0 +1,122 @@
+{
+  "dce3da0m0k8s738lv270": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:45:12.213489Z",
+      "finished": "2026-12-11T17:47:06.07792Z",
+      "running": "2026-12-11T17:46:37.634078Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3e6lorb1c738ta00g": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:47:06.728742Z",
+      "finished": "2026-12-11T17:47:38.032614Z",
+      "running": "2026-12-11T17:47:08.089951Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3eel97ukc738s0bag": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:47:38.621515Z",
+      "finished": "2026-12-11T17:48:12.704082Z",
+      "running": "2026-12-11T17:47:44.067337Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3enfamn1s73aqvmc0": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:48:13.312001Z",
+      "finished": "2026-12-11T17:48:41.962097Z",
+      "running": "2026-12-11T17:48:14.291165Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3eulorb1c738ta0qg": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:48:42.545431Z",
+      "finished": "2026-12-11T17:49:11.96639Z",
+      "running": "2026-12-11T17:48:43.963421Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3f67amn1s73aqvmu0": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:49:12.36352Z",
+      "finished": "2026-12-11T17:49:41.471814Z",
+      "running": "2026-12-11T17:49:13.472253Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3fdlorb1c738ta1bg": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:49:42.385753Z",
+      "finished": "2026-12-11T17:50:11.401044Z",
+      "running": "2026-12-11T17:49:43.564643Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3fkvamn1s73aqvnc0": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:50:11.771111Z",
+      "finished": "2026-12-11T17:50:40.509236Z",
+      "running": "2026-12-11T17:50:12.791908Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3fsfamn1s73aqvnk0": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:50:41.055948Z",
+      "finished": "2026-12-11T17:51:10.631154Z",
+      "running": "2026-12-11T17:50:42.680562Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  },
+  "dce3g3l97ukc738s0d40": {
+    "status": "DONE",
+    "backend": "ibm_marrakesh",
+    "timestamps": {
+      "created": "2026-12-11T17:51:11.034273Z",
+      "finished": "2026-12-11T17:51:40.081389Z",
+      "running": "2026-12-11T17:51:12.054519Z"
+    },
+    "qpu_charge_time_seconds": 22,
+    "circuits_execution_time_ns": 19562883328,
+    "versions": "qiskit_ibm_runtime-0.49.0,qiskit-2.5.2*,qiskit_aer-0.17.2*"
+  }
+}

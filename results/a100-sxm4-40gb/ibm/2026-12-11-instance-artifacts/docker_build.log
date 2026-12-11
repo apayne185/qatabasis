@@ -1,0 +1,1281 @@
+[Make] GPU detected — CUDA acceleration enabled.
+[Make] Building Docker image 'vqe-mpi-gpu' ...
+docker build -t vqe-mpi-gpu .
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 4.25kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 90B done
+#3 DONE 0.0s
+
+#4 [ 1/11] FROM docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04@sha256:d49bb8a4ff97fb5fe477947a3f02aa8c0a53eae77e11f00ec28618a0bcaa2ad1
+#4 resolve docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04@sha256:d49bb8a4ff97fb5fe477947a3f02aa8c0a53eae77e11f00ec28618a0bcaa2ad1 0.0s done
+#4 ...
+
+#5 [internal] load build context
+#5 transferring context: 7.60MB 0.1s done
+#5 DONE 0.1s
+
+#4 [ 1/11] FROM docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04@sha256:d49bb8a4ff97fb5fe477947a3f02aa8c0a53eae77e11f00ec28618a0bcaa2ad1
+#4 sha256:91376825b4324e2abec846fbaaa2042bac4bbe0a97a4cc4f1914e80a297fa7f6 88.90kB / 88.90kB 0.0s done
+#4 sha256:18ef190c1b6c9d96dbbd26f49ec1548ab03a7746ca5877eed3e8c6d39a8c762e 1.52kB / 1.52kB 0.0s done
+#4 sha256:6aee6792f0ce4b47d774df27fb918aace91ef8d468dd9a214eba9a845ad52cd9 1.68kB / 1.68kB 0.0s done
+#4 sha256:835e4741a0ed629c57f53388056767b4f1fad8a94e8513d0a49deb565e276141 64.09kB / 64.09kB 0.0s done
+#4 sha256:150ae9de14cf67d192ab855eb94172865ba70f5b4b2e832ffed3e8f1df6307f5 6.89kB / 6.89kB 0.0s done
+#4 sha256:af813042aa5b3f88f04ca55f2bdba48846781439e69541120f5f3d81dfa77d4f 184B / 184B 0.0s done
+#4 sha256:df2824ac310a017894dc4f4c26c50ff01525f48c0d1eda8738822ed4d09550b8 4.64MB / 4.64MB 0.0s done
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 7.34MB / 2.53GB 0.2s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 28.31MB / 1.44GB 0.2s
+#4 sha256:16e8a5a726fd0b9296e2ffce9d0b05e2640937b7cb4b97cecbae4c6792e5d6b8 6.29MB / 57.38MB 0.2s
+#4 sha256:6414378b647780fee8fd903ddb9541d134a1947ce092d08bdeb23a54cb3684ac 29.54MB / 29.54MB 0.2s done
+#4 sha256:16e8a5a726fd0b9296e2ffce9d0b05e2640937b7cb4b97cecbae4c6792e5d6b8 32.22MB / 57.38MB 0.3s
+#4 extracting sha256:6414378b647780fee8fd903ddb9541d134a1947ce092d08bdeb23a54cb3684ac
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 101.71MB / 1.44GB 0.5s
+#4 sha256:16e8a5a726fd0b9296e2ffce9d0b05e2640937b7cb4b97cecbae4c6792e5d6b8 57.38MB / 57.38MB 0.4s done
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 153.09MB / 2.53GB 0.8s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 183.72MB / 1.44GB 0.8s
+#4 extracting sha256:6414378b647780fee8fd903ddb9541d134a1947ce092d08bdeb23a54cb3684ac 0.7s done
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 270.50MB / 1.44GB 1.1s
+#4 extracting sha256:df2824ac310a017894dc4f4c26c50ff01525f48c0d1eda8738822ed4d09550b8 0.1s done
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 325.06MB / 2.53GB 1.4s
+#4 extracting sha256:16e8a5a726fd0b9296e2ffce9d0b05e2640937b7cb4b97cecbae4c6792e5d6b8
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 356.52MB / 1.44GB 1.4s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 442.50MB / 1.44GB 1.7s
+#4 extracting sha256:16e8a5a726fd0b9296e2ffce9d0b05e2640937b7cb4b97cecbae4c6792e5d6b8 0.6s done
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 494.93MB / 2.53GB 2.0s
+#4 extracting sha256:af813042aa5b3f88f04ca55f2bdba48846781439e69541120f5f3d81dfa77d4f 0.0s done
+#4 extracting sha256:150ae9de14cf67d192ab855eb94172865ba70f5b4b2e832ffed3e8f1df6307f5 0.0s done
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 527.43MB / 1.44GB 2.0s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 616.56MB / 1.44GB 2.3s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 639.63MB / 2.53GB 2.6s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 702.55MB / 1.44GB 2.6s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 784.92MB / 1.44GB 2.9s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 794.82MB / 2.53GB 3.3s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 875.56MB / 1.44GB 3.2s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 962.59MB / 1.44GB 3.5s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 965.74MB / 2.53GB 3.9s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.05GB / 1.44GB 3.8s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.14GB / 1.44GB 4.1s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.09GB / 2.53GB 4.4s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.22GB / 1.44GB 4.4s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.23GB / 2.53GB 4.8s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.31GB / 1.44GB 4.7s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.40GB / 1.44GB 5.0s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.36GB / 2.53GB 5.3s
+#4 sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 1.44GB / 1.44GB 5.7s done
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.55GB / 2.53GB 5.9s
+#4 extracting sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.69GB / 2.53GB 6.3s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.83GB / 2.53GB 6.8s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 1.98GB / 2.53GB 7.2s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 2.11GB / 2.53GB 7.7s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 2.25GB / 2.53GB 8.1s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 2.39GB / 2.53GB 8.6s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 2.53GB / 2.53GB 9.0s
+#4 sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 2.53GB / 2.53GB 9.9s done
+#4 extracting sha256:ed090066e06c7eaa241e8fc89f9ec6272b77d864f132c5f826b0a9a7837b18b9 10.1s done
+#4 DONE 16.0s
+
+#4 [ 1/11] FROM docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04@sha256:d49bb8a4ff97fb5fe477947a3f02aa8c0a53eae77e11f00ec28618a0bcaa2ad1
+#4 extracting sha256:835e4741a0ed629c57f53388056767b4f1fad8a94e8513d0a49deb565e276141 0.0s done
+#4 extracting sha256:6aee6792f0ce4b47d774df27fb918aace91ef8d468dd9a214eba9a845ad52cd9 done
+#4 extracting sha256:18ef190c1b6c9d96dbbd26f49ec1548ab03a7746ca5877eed3e8c6d39a8c762e done
+#4 extracting sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff
+#4 extracting sha256:6b55bfaf2c7eaa1e25aa2711630648ce7539f32e08d1718de9537ab77523d2ff 20.2s done
+#4 DONE 36.2s
+
+#4 [ 1/11] FROM docker.io/nvidia/cuda:12.6.3-devel-ubuntu22.04@sha256:d49bb8a4ff97fb5fe477947a3f02aa8c0a53eae77e11f00ec28618a0bcaa2ad1
+#4 extracting sha256:91376825b4324e2abec846fbaaa2042bac4bbe0a97a4cc4f1914e80a297fa7f6 0.0s done
+#4 DONE 36.2s
+
+#6 [ 2/11] RUN apt-get update && apt-get install -y --no-install-recommends     build-essential     cmake     git     wget     curl     libopenmpi-dev     openmpi-bin     libcurl4-openssl-dev     libopenblas-dev     python3.11     python3.11-dev     python3-pip     python3.11-venv     libgfortran5     libgomp1     && rm -rf /var/lib/apt/lists/*
+#6 0.228 Get:1 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+#6 0.228 Get:2 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+#6 0.300 Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+#6 0.318 Get:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+#6 0.354 Get:5 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  InRelease [1578 B]
+#6 0.401 Get:6 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1378 kB]
+#6 0.474 Get:7 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+#6 0.516 Get:8 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+#6 0.524 Get:9 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+#6 0.524 Get:10 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4656 kB]
+#6 0.536 Get:11 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+#6 0.545 Get:12 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+#6 0.582 Get:13 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+#6 0.680 Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4976 kB]
+#6 0.704 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8613 kB]
+#6 0.748 Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1677 kB]
+#6 0.756 Get:17 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+#6 0.762 Get:18 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+#6 0.763 Get:19 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+#6 0.968 Get:20 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  Packages [3332 kB]
+#6 2.395 Fetched 53.6 MB in 2s (24.5 MB/s)
+#6 2.395 Reading package lists...
+#6 3.662 Reading package lists...
+#6 4.919 Building dependency tree...
+#6 5.177 Reading state information...
+#6 5.370 build-essential is already the newest version (12.9ubuntu3).
+#6 5.370 build-essential set to manually installed.
+#6 5.370 The following additional packages will be installed:
+#6 5.370   autoconf automake autotools-dev cmake-data cpp-11 dh-elpa-helper
+#6 5.370   emacsen-common g++-11 gcc-11 gcc-11-base gcc-12-base gfortran-11 git-man
+#6 5.370   ibverbs-providers libarchive13 libasan6 libatomic1 libbrotli1 libbsd0
+#6 5.370   libcbor0.8 libcc1-0 libcurl3-gnutls libcurl4 libedit2 liberror-perl
+#6 5.370   libevent-2.1-7 libevent-core-2.1-7 libevent-dev libevent-extra-2.1-7
+#6 5.370   libevent-openssl-2.1-7 libevent-pthreads-2.1-7 libexpat1 libexpat1-dev
+#6 5.371   libfabric1 libfido2-1 libgcc-11-dev libgcc-s1 libgfortran-11-dev
+#6 5.371   libhwloc-dev libhwloc-plugins libhwloc15 libibverbs-dev libibverbs1 libicu70
+#6 5.371   libitm1 libjs-jquery libjs-jquery-ui libjsoncpp25 liblsan0 libltdl-dev
+#6 5.371   libltdl7 libmd0 libmpdec3 libnghttp2-14 libnl-3-200 libnl-3-dev
+#6 5.371   libnl-route-3-200 libnl-route-3-dev libnuma-dev libnuma1
+#6 5.371   libopenblas-pthread-dev libopenblas0 libopenblas0-pthread libopenmpi3
+#6 5.371   libpciaccess0 libpmix-dev libpmix2 libpsl5 libpsm-infinipath1 libpsm2-2
+#6 5.371   libpython3-stdlib libpython3.10-minimal libpython3.10-stdlib libpython3.11
+#6 5.371   libpython3.11-dev libpython3.11-minimal libpython3.11-stdlib libquadmath0
+#6 5.371   librdmacm1 librhash0 librtmp1 libsigsegv2 libssh-4 libstdc++-11-dev
+#6 5.371   libstdc++6 libtsan0 libubsan1 libucx0 libuv1 libx11-6 libx11-data libxau6
+#6 5.371   libxcb1 libxdmcp6 libxext6 libxml2 libxnvctrl0 m4 media-types
+#6 5.371   ocl-icd-libopencl1 openmpi-common openssh-client python3 python3-distutils
+#6 5.371   python3-lib2to3 python3-minimal python3-pip-whl python3-pkg-resources
+#6 5.371   python3-setuptools python3-setuptools-whl python3-wheel python3.10
+#6 5.371   python3.10-minimal python3.11-minimal zlib1g-dev
+#6 5.373 Suggested packages:
+#6 5.373   autoconf-archive gnu-standards autoconf-doc libtool gettext cmake-doc
+#6 5.373   ninja-build cmake-format gcc-11-locales g++-11-multilib gcc-11-doc
+#6 5.373   gcc-11-multilib gfortran-11-multilib gfortran-11-doc libcoarrays-dev
+#6 5.373   gettext-base git-daemon-run | git-daemon-sysvinit git-doc git-email git-gui
+#6 5.373   gitk gitweb git-cvs git-mediawiki git-svn lrzip libcurl4-doc libidn11-dev
+#6 5.373   libkrb5-dev libldap2-dev librtmp-dev libssh2-1-dev libssl-dev pkg-config
+#6 5.373   libhwloc-contrib-plugins libjs-jquery-ui-docs libtool-doc openmpi-doc
+#6 5.373   pciutils libstdc++-11-doc m4-doc opencl-icd gfortran | fortran-compiler
+#6 5.373   keychain libpam-ssh monkeysphere ssh-askpass python3-doc python3-tk
+#6 5.373   python3-venv python-setuptools-doc python3.10-venv python3.10-doc
+#6 5.373   binfmt-support python3.11-doc
+#6 5.373 Recommended packages:
+#6 5.373   less javascript-common libtool libcoarrays-openmpi-dev publicsuffix xauth
+#6 5.373   python3-dev
+#6 5.786 The following NEW packages will be installed:
+#6 5.786   autoconf automake autotools-dev cmake cmake-data curl dh-elpa-helper
+#6 5.786   emacsen-common gfortran-11 git git-man ibverbs-providers libarchive13
+#6 5.786   libbrotli1 libbsd0 libcbor0.8 libcurl3-gnutls libcurl4 libcurl4-openssl-dev
+#6 5.786   libedit2 liberror-perl libevent-2.1-7 libevent-core-2.1-7 libevent-dev
+#6 5.786   libevent-extra-2.1-7 libevent-openssl-2.1-7 libevent-pthreads-2.1-7
+#6 5.786   libexpat1 libexpat1-dev libfabric1 libfido2-1 libgfortran-11-dev
+#6 5.786   libgfortran5 libhwloc-dev libhwloc-plugins libhwloc15 libibverbs-dev
+#6 5.786   libibverbs1 libicu70 libjs-jquery libjs-jquery-ui libjsoncpp25 libltdl-dev
+#6 5.786   libltdl7 libmd0 libmpdec3 libnghttp2-14 libnl-3-200 libnl-3-dev
+#6 5.786   libnl-route-3-200 libnl-route-3-dev libnuma-dev libnuma1 libopenblas-dev
+#6 5.786   libopenblas-pthread-dev libopenblas0 libopenblas0-pthread libopenmpi-dev
+#6 5.786   libopenmpi3 libpciaccess0 libpmix-dev libpmix2 libpsl5 libpsm-infinipath1
+#6 5.786   libpsm2-2 libpython3-stdlib libpython3.10-minimal libpython3.10-stdlib
+#6 5.786   libpython3.11 libpython3.11-dev libpython3.11-minimal libpython3.11-stdlib
+#6 5.786   librdmacm1 librhash0 librtmp1 libsigsegv2 libssh-4 libucx0 libuv1 libx11-6
+#6 5.787   libx11-data libxau6 libxcb1 libxdmcp6 libxext6 libxml2 libxnvctrl0 m4
+#6 5.787   media-types ocl-icd-libopencl1 openmpi-bin openmpi-common openssh-client
+#6 5.787   python3 python3-distutils python3-lib2to3 python3-minimal python3-pip
+#6 5.787   python3-pip-whl python3-pkg-resources python3-setuptools
+#6 5.787   python3-setuptools-whl python3-wheel python3.10 python3.10-minimal
+#6 5.787   python3.11 python3.11-dev python3.11-minimal python3.11-venv wget zlib1g-dev
+#6 5.788 The following packages will be upgraded:
+#6 5.788   cpp-11 g++-11 gcc-11 gcc-11-base gcc-12-base libasan6 libatomic1 libcc1-0
+#6 5.788   libgcc-11-dev libgcc-s1 libgomp1 libitm1 liblsan0 libquadmath0
+#6 5.789   libstdc++-11-dev libstdc++6 libtsan0 libubsan1
+#6 5.978 18 upgraded, 111 newly installed, 0 to remove and 87 not upgraded.
+#6 5.978 Need to get 142 MB of archives.
+#6 5.978 After this operation, 395 MB of additional disk space will be used.
+#6 5.978 Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-minimal amd64 3.10.12-1~22.04.19 [817 kB]
+#6 6.097 Get:2 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  libxnvctrl0 620.70.10-1ubuntu1 [11.2 kB]
+#6 6.519 Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libexpat1 amd64 2.4.7-1ubuntu0.13 [104 kB]
+#6 6.525 Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10-minimal amd64 3.10.12-1~22.04.19 [2270 kB]
+#6 6.679 Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-minimal amd64 3.10.6-1~22.04.1 [24.3 kB]
+#6 6.680 Get:6 http://archive.ubuntu.com/ubuntu jammy/main amd64 media-types all 7.0.0 [25.5 kB]
+#6 6.680 Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libatomic1 amd64 12.3.0-1ubuntu1~22.04.3 [10.5 kB]
+#6 6.680 Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libubsan1 amd64 12.3.0-1ubuntu1~22.04.3 [976 kB]
+#6 6.711 Get:9 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libquadmath0 amd64 12.3.0-1ubuntu1~22.04.3 [154 kB]
+#6 6.716 Get:10 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 liblsan0 amd64 12.3.0-1ubuntu1~22.04.3 [1069 kB]
+#6 6.747 Get:11 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libitm1 amd64 12.3.0-1ubuntu1~22.04.3 [30.2 kB]
+#6 6.747 Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgomp1 amd64 12.3.0-1ubuntu1~22.04.3 [127 kB]
+#6 6.750 Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-12-base amd64 12.3.0-1ubuntu1~22.04.3 [216 kB]
+#6 6.755 Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgcc-s1 amd64 12.3.0-1ubuntu1~22.04.3 [53.9 kB]
+#6 6.830 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcc1-0 amd64 12.3.0-1ubuntu1~22.04.3 [48.3 kB]
+#6 6.831 Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libstdc++6 amd64 12.3.0-1ubuntu1~22.04.3 [699 kB]
+#6 6.838 Get:17 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmpdec3 amd64 2.5.1-2build2 [86.8 kB]
+#6 6.838 Get:18 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-stdlib amd64 3.10.12-1~22.04.19 [1851 kB]
+#6 6.857 Get:19 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10 amd64 3.10.12-1~22.04.19 [508 kB]
+#6 6.862 Get:20 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3-stdlib amd64 3.10.6-1~22.04.1 [6812 B]
+#6 6.862 Get:21 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3 amd64 3.10.6-1~22.04.1 [22.8 kB]
+#6 6.863 Get:22 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpython3.11-minimal amd64 3.11.0~rc1-1~22.04.1 [837 kB]
+#6 6.871 Get:23 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3.11-minimal amd64 3.11.0~rc1-1~22.04.1 [2389 kB]
+#6 6.927 Get:24 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmd0 amd64 1.0.4-1build1 [23.0 kB]
+#6 6.982 Get:25 http://archive.ubuntu.com/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
+#6 6.983 Get:26 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libicu70 amd64 70.1-2ubuntu1.2 [10.6 MB]
+#6 7.148 Get:27 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2 amd64 2.9.13+dfsg-1ubuntu0.14 [765 kB]
+#6 7.152 Get:28 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-pkg-resources all 59.6.0-1.2ubuntu0.22.04.3 [133 kB]
+#6 7.153 Get:29 http://archive.ubuntu.com/ubuntu jammy/main amd64 libcbor0.8 amd64 0.8.0-2ubuntu1 [24.6 kB]
+#6 7.154 Get:30 http://archive.ubuntu.com/ubuntu jammy/main amd64 libedit2 amd64 3.1-20210910-1build1 [96.8 kB]
+#6 7.155 Get:31 http://archive.ubuntu.com/ubuntu jammy/main amd64 libfido2-1 amd64 1.10.0-1 [82.8 kB]
+#6 7.155 Get:32 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libnghttp2-14 amd64 1.43.0-1ubuntu0.5 [77.0 kB]
+#6 7.156 Get:33 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnuma1 amd64 2.0.14-3ubuntu2 [22.5 kB]
+#6 7.157 Get:34 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpsl5 amd64 0.21.0-1.2build2 [58.4 kB]
+#6 7.157 Get:35 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libuv1 amd64 1.43.0-1ubuntu0.1 [92.7 kB]
+#6 7.225 Get:36 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau6 amd64 1:1.0.9-1build5 [7634 B]
+#6 7.301 Get:37 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu5 [10.9 kB]
+#6 7.301 Get:38 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1 amd64 1.14-3ubuntu3 [49.0 kB]
+#6 7.302 Get:39 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-data all 2:1.7.5-1ubuntu0.4 [120 kB]
+#6 7.303 Get:40 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-6 amd64 2:1.7.5-1ubuntu0.4 [668 kB]
+#6 7.307 Get:41 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxext6 amd64 2:1.3.4-1build1 [31.8 kB]
+#6 7.308 Get:42 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 openssh-client amd64 1:8.9p1-3ubuntu0.18 [905 kB]
+#6 7.313 Get:43 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 wget amd64 1.21.2-2ubuntu1.5 [339 kB]
+#6 7.316 Get:44 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsigsegv2 amd64 2.13-1ubuntu3 [14.6 kB]
+#6 7.316 Get:45 http://archive.ubuntu.com/ubuntu jammy/main amd64 m4 amd64 1.4.18-5ubuntu2 [199 kB]
+#6 7.377 Get:46 http://archive.ubuntu.com/ubuntu jammy/main amd64 autoconf all 2.71-2 [338 kB]
+#6 7.452 Get:47 http://archive.ubuntu.com/ubuntu jammy/main amd64 autotools-dev all 20220109.1 [44.9 kB]
+#6 7.453 Get:48 http://archive.ubuntu.com/ubuntu jammy/main amd64 automake all 1:1.16.5-1.3 [558 kB]
+#6 7.456 Get:49 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libarchive13 amd64 3.6.0-1ubuntu1.9 [368 kB]
+#6 7.459 Get:50 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 [315 kB]
+#6 7.461 Get:51 http://archive.ubuntu.com/ubuntu jammy/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build4 [58.2 kB]
+#6 7.462 Get:52 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libssh-4 amd64 0.9.6-2ubuntu0.22.04.9 [188 kB]
+#6 7.463 Get:53 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl4 amd64 7.81.0-1ubuntu1.30 [293 kB]
+#6 7.465 Get:54 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjsoncpp25 amd64 1.9.5-3 [80.0 kB]
+#6 7.466 Get:55 http://archive.ubuntu.com/ubuntu jammy/main amd64 librhash0 amd64 1.4.2-1ubuntu1 [125 kB]
+#6 7.528 Get:56 http://archive.ubuntu.com/ubuntu jammy/main amd64 dh-elpa-helper all 2.0.9ubuntu1 [7610 B]
+#6 7.604 Get:57 http://archive.ubuntu.com/ubuntu jammy/main amd64 emacsen-common all 3.0.4 [14.9 kB]
+#6 7.604 Get:58 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake-data all 3.22.1-1ubuntu1.22.04.2 [1913 kB]
+#6 7.616 Get:59 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake amd64 3.22.1-1ubuntu1.22.04.2 [5010 kB]
+#6 7.697 Get:60 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 g++-11 amd64 11.4.0-1ubuntu1~22.04.3 [11.4 MB]
+#6 7.914 Get:61 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libstdc++-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [2101 kB]
+#6 7.927 Get:62 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libasan6 amd64 11.4.0-1ubuntu1~22.04.3 [2283 kB]
+#6 7.988 Get:63 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-11 amd64 11.4.0-1ubuntu1~22.04.3 [20.1 MB]
+#6 8.314 Get:64 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgcc-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [2517 kB]
+#6 8.374 Get:65 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtsan0 amd64 11.4.0-1ubuntu1~22.04.3 [2260 kB]
+#6 8.401 Get:66 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cpp-11 amd64 11.4.0-1ubuntu1~22.04.3 [10.0 MB]
+#6 8.593 Get:67 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-11-base amd64 11.4.0-1ubuntu1~22.04.3 [216 kB]
+#6 8.595 Get:68 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 curl amd64 7.81.0-1ubuntu1.30 [194 kB]
+#6 8.596 Get:69 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgfortran5 amd64 12.3.0-1ubuntu1~22.04.3 [879 kB]
+#6 8.603 Get:70 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgfortran-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [842 kB]
+#6 8.608 Get:71 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gfortran-11 amd64 11.4.0-1ubuntu1~22.04.3 [11.2 MB]
+#6 8.825 Get:72 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl3-gnutls amd64 7.81.0-1ubuntu1.30 [287 kB]
+#6 8.827 Get:73 http://archive.ubuntu.com/ubuntu jammy/main amd64 liberror-perl all 0.17029-1 [26.5 kB]
+#6 8.827 Get:74 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git-man all 1:2.34.1-1ubuntu1.20 [954 kB]
+#6 8.844 Get:75 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git amd64 1:2.34.1-1ubuntu1.20 [3177 kB]
+#6 8.901 Get:76 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnl-3-200 amd64 3.5.0-0.1 [59.1 kB]
+#6 8.902 Get:77 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnl-route-3-200 amd64 3.5.0-0.1 [180 kB]
+#6 8.904 Get:78 http://archive.ubuntu.com/ubuntu jammy/main amd64 libibverbs1 amd64 39.0-1 [69.3 kB]
+#6 8.905 Get:79 http://archive.ubuntu.com/ubuntu jammy/main amd64 ibverbs-providers amd64 39.0-1 [341 kB]
+#6 8.911 Get:80 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl4-openssl-dev amd64 7.81.0-1ubuntu1.30 [387 kB]
+#6 8.977 Get:81 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-2.1-7 amd64 2.1.12-stable-1ubuntu0.3 [149 kB]
+#6 8.980 Get:82 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-core-2.1-7 amd64 2.1.12-stable-1ubuntu0.3 [94.3 kB]
+#6 8.981 Get:83 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-extra-2.1-7 amd64 2.1.12-stable-1ubuntu0.3 [65.8 kB]
+#6 8.982 Get:84 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-pthreads-2.1-7 amd64 2.1.12-stable-1ubuntu0.3 [7636 B]
+#6 9.053 Get:85 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-openssl-2.1-7 amd64 2.1.12-stable-1ubuntu0.3 [15.7 kB]
+#6 9.054 Get:86 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libevent-dev amd64 2.1.12-stable-1ubuntu0.3 [279 kB]
+#6 9.058 Get:87 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libexpat1-dev amd64 2.4.7-1ubuntu0.13 [157 kB]
+#6 9.060 Get:88 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libpsm-infinipath1 amd64 3.3+20.604758e7-6.1 [170 kB]
+#6 9.063 Get:89 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libpsm2-2 amd64 11.2.185-1 [182 kB]
+#6 9.066 Get:90 http://archive.ubuntu.com/ubuntu jammy/main amd64 librdmacm1 amd64 39.0-1 [71.2 kB]
+#6 9.129 Get:91 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libfabric1 amd64 1.11.0-3 [558 kB]
+#6 9.138 Get:92 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libhwloc15 amd64 2.7.0-2ubuntu1 [159 kB]
+#6 9.141 Get:93 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjs-jquery all 3.6.0+dfsg+~3.5.13-1 [321 kB]
+#6 9.147 Get:94 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libjs-jquery-ui all 1.13.1+dfsg-1 [253 kB]
+#6 9.205 Get:95 http://archive.ubuntu.com/ubuntu jammy/main amd64 libltdl7 amd64 2.4.6-15build2 [39.6 kB]
+#6 9.205 Get:96 http://archive.ubuntu.com/ubuntu jammy/main amd64 libltdl-dev amd64 2.4.6-15build2 [169 kB]
+#6 9.207 Get:97 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnl-3-dev amd64 3.5.0-0.1 [101 kB]
+#6 9.209 Get:98 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnl-route-3-dev amd64 3.5.0-0.1 [202 kB]
+#6 9.211 Get:99 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenblas0-pthread amd64 0.3.20+ds-1 [6803 kB]
+#6 9.322 Get:100 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenblas0 amd64 0.3.20+ds-1 [6098 B]
+#6 9.322 Get:101 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenblas-pthread-dev amd64 0.3.20+ds-1 [4634 kB]
+#6 9.401 Get:102 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenblas-dev amd64 0.3.20+ds-1 [18.6 kB]
+#6 9.552 Get:103 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpciaccess0 amd64 0.16-3 [19.1 kB]
+#6 9.703 Get:104 http://archive.ubuntu.com/ubuntu jammy/universe amd64 ocl-icd-libopencl1 amd64 2.2.14-3 [39.1 kB]
+#6 9.779 Get:105 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libhwloc-plugins amd64 2.7.0-2ubuntu1 [15.6 kB]
+#6 9.806 Get:106 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libpmix2 amd64 4.1.2-2ubuntu1 [604 kB]
+#6 10.06 Get:107 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libucx0 amd64 1.12.1~rc2-1 [891 kB]
+#6 10.15 Get:108 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenmpi3 amd64 4.1.2-2ubuntu1 [2594 kB]
+#6 10.25 Get:109 http://archive.ubuntu.com/ubuntu jammy/main amd64 libnuma-dev amd64 2.0.14-3ubuntu2 [35.9 kB]
+#6 10.25 Get:110 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libhwloc-dev amd64 2.7.0-2ubuntu1 [256 kB]
+#6 10.26 Get:111 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 zlib1g-dev amd64 1:1.2.11.dfsg-2ubuntu9.2 [164 kB]
+#6 10.26 Get:112 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libpmix-dev amd64 4.1.2-2ubuntu1 [805 kB]
+#6 10.28 Get:113 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpython3.11-stdlib amd64 3.11.0~rc1-1~22.04.1 [1860 kB]
+#6 10.31 Get:114 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpython3.11 amd64 3.11.0~rc1-1~22.04.1 [2232 kB]
+#6 10.35 Get:115 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libpython3.11-dev amd64 3.11.0~rc1-1~22.04.1 [5619 kB]
+#6 10.44 Get:116 http://archive.ubuntu.com/ubuntu jammy/universe amd64 openmpi-common all 4.1.2-2ubuntu1 [162 kB]
+#6 10.44 Get:117 http://archive.ubuntu.com/ubuntu jammy/universe amd64 openmpi-bin amd64 4.1.2-2ubuntu1 [116 kB]
+#6 10.45 Get:118 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-lib2to3 all 3.10.8-1~22.04 [77.6 kB]
+#6 10.45 Get:119 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-distutils all 3.10.8-1~22.04 [139 kB]
+#6 10.45 Get:120 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-setuptools all 59.6.0-1.2ubuntu0.22.04.3 [340 kB]
+#6 10.46 Get:121 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3-wheel all 0.37.1-2ubuntu0.22.04.1 [32.0 kB]
+#6 10.46 Get:122 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3-pip all 22.0.2+dfsg-1ubuntu0.7 [1306 kB]
+#6 10.47 Get:123 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3-pip-whl all 22.0.2+dfsg-1ubuntu0.7 [1683 kB]
+#6 10.51 Get:124 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3-setuptools-whl all 59.6.0-1.2ubuntu0.22.04.3 [789 kB]
+#6 10.55 Get:125 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3.11 amd64 3.11.0~rc1-1~22.04.1 [550 kB]
+#6 10.55 Get:126 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3.11-dev amd64 3.11.0~rc1-1~22.04.1 [614 kB]
+#6 10.55 Get:127 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 python3.11-venv amd64 3.11.0~rc1-1~22.04.1 [5734 B]
+#6 10.55 Get:128 http://archive.ubuntu.com/ubuntu jammy/main amd64 libibverbs-dev amd64 39.0-1 [628 kB]
+#6 10.56 Get:129 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libopenmpi-dev amd64 4.1.2-2ubuntu1 [867 kB]
+#6 10.70 debconf: delaying package configuration, since apt-utils is not installed
+#6 10.74 Fetched 142 MB in 5s (29.9 MB/s)
+#6 10.76 Selecting previously unselected package libpython3.10-minimal:amd64.
+#6 10.76 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14856 files and directories currently installed.)
+#6 10.78 Preparing to unpack .../libpython3.10-minimal_3.10.12-1~22.04.19_amd64.deb ...
+#6 10.78 Unpacking libpython3.10-minimal:amd64 (3.10.12-1~22.04.19) ...
+#6 10.86 Selecting previously unselected package libexpat1:amd64.
+#6 10.87 Preparing to unpack .../libexpat1_2.4.7-1ubuntu0.13_amd64.deb ...
+#6 10.87 Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
+#6 10.89 Selecting previously unselected package python3.10-minimal.
+#6 10.90 Preparing to unpack .../python3.10-minimal_3.10.12-1~22.04.19_amd64.deb ...
+#6 10.90 Unpacking python3.10-minimal (3.10.12-1~22.04.19) ...
+#6 10.96 Setting up libpython3.10-minimal:amd64 (3.10.12-1~22.04.19) ...
+#6 10.96 Setting up libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
+#6 10.97 Setting up python3.10-minimal (3.10.12-1~22.04.19) ...
+#6 11.62 Selecting previously unselected package python3-minimal.
+#6 11.62 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15160 files and directories currently installed.)
+#6 11.63 Preparing to unpack .../0-python3-minimal_3.10.6-1~22.04.1_amd64.deb ...
+#6 11.63 Unpacking python3-minimal (3.10.6-1~22.04.1) ...
+#6 11.65 Selecting previously unselected package media-types.
+#6 11.66 Preparing to unpack .../1-media-types_7.0.0_all.deb ...
+#6 11.66 Unpacking media-types (7.0.0) ...
+#6 11.68 Preparing to unpack .../2-libatomic1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.69 Unpacking libatomic1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.71 Preparing to unpack .../3-libubsan1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.72 Unpacking libubsan1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.76 Preparing to unpack .../4-libquadmath0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.76 Unpacking libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.79 Preparing to unpack .../5-liblsan0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.80 Unpacking liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.84 Preparing to unpack .../6-libitm1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.85 Unpacking libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.87 Preparing to unpack .../7-libgomp1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.88 Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.90 Preparing to unpack .../8-gcc-12-base_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.91 Unpacking gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 11.94 Setting up gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 11.97 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15187 files and directories currently installed.)
+#6 11.98 Preparing to unpack .../libgcc-s1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 11.98 Unpacking libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 12.01 Setting up libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 12.04 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15187 files and directories currently installed.)
+#6 12.05 Preparing to unpack .../libcc1-0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 12.06 Unpacking libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 12.09 Preparing to unpack .../libstdc++6_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 12.11 Unpacking libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+#6 12.16 Setting up libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 12.18 Selecting previously unselected package libmpdec3:amd64.
+#6 12.18 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15187 files and directories currently installed.)
+#6 12.19 Preparing to unpack .../libmpdec3_2.5.1-2build2_amd64.deb ...
+#6 12.20 Unpacking libmpdec3:amd64 (2.5.1-2build2) ...
+#6 12.22 Selecting previously unselected package libpython3.10-stdlib:amd64.
+#6 12.22 Preparing to unpack .../libpython3.10-stdlib_3.10.12-1~22.04.19_amd64.deb ...
+#6 12.22 Unpacking libpython3.10-stdlib:amd64 (3.10.12-1~22.04.19) ...
+#6 12.33 Selecting previously unselected package python3.10.
+#6 12.33 Preparing to unpack .../python3.10_3.10.12-1~22.04.19_amd64.deb ...
+#6 12.33 Unpacking python3.10 (3.10.12-1~22.04.19) ...
+#6 12.35 Selecting previously unselected package libpython3-stdlib:amd64.
+#6 12.36 Preparing to unpack .../libpython3-stdlib_3.10.6-1~22.04.1_amd64.deb ...
+#6 12.36 Unpacking libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+#6 12.38 Setting up python3-minimal (3.10.6-1~22.04.1) ...
+#6 12.55 Selecting previously unselected package python3.
+#6 12.55 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15561 files and directories currently installed.)
+#6 12.56 Preparing to unpack .../000-python3_3.10.6-1~22.04.1_amd64.deb ...
+#6 12.57 Unpacking python3 (3.10.6-1~22.04.1) ...
+#6 12.59 Selecting previously unselected package libpython3.11-minimal:amd64.
+#6 12.60 Preparing to unpack .../001-libpython3.11-minimal_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 12.60 Unpacking libpython3.11-minimal:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 12.69 Selecting previously unselected package python3.11-minimal.
+#6 12.69 Preparing to unpack .../002-python3.11-minimal_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 12.70 Unpacking python3.11-minimal (3.11.0~rc1-1~22.04.1) ...
+#6 12.75 Selecting previously unselected package libmd0:amd64.
+#6 12.75 Preparing to unpack .../003-libmd0_1.0.4-1build1_amd64.deb ...
+#6 12.75 Unpacking libmd0:amd64 (1.0.4-1build1) ...
+#6 12.77 Selecting previously unselected package libbsd0:amd64.
+#6 12.78 Preparing to unpack .../004-libbsd0_0.11.5-1_amd64.deb ...
+#6 12.78 Unpacking libbsd0:amd64 (0.11.5-1) ...
+#6 12.80 Selecting previously unselected package libicu70:amd64.
+#6 12.80 Preparing to unpack .../005-libicu70_70.1-2ubuntu1.2_amd64.deb ...
+#6 12.80 Unpacking libicu70:amd64 (70.1-2ubuntu1.2) ...
+#6 12.95 Selecting previously unselected package libxml2:amd64.
+#6 12.95 Preparing to unpack .../006-libxml2_2.9.13+dfsg-1ubuntu0.14_amd64.deb ...
+#6 12.96 Unpacking libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
+#6 12.99 Selecting previously unselected package python3-pkg-resources.
+#6 12.99 Preparing to unpack .../007-python3-pkg-resources_59.6.0-1.2ubuntu0.22.04.3_all.deb ...
+#6 12.99 Unpacking python3-pkg-resources (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 13.02 Selecting previously unselected package libcbor0.8:amd64.
+#6 13.02 Preparing to unpack .../008-libcbor0.8_0.8.0-2ubuntu1_amd64.deb ...
+#6 13.02 Unpacking libcbor0.8:amd64 (0.8.0-2ubuntu1) ...
+#6 13.04 Selecting previously unselected package libedit2:amd64.
+#6 13.05 Preparing to unpack .../009-libedit2_3.1-20210910-1build1_amd64.deb ...
+#6 13.05 Unpacking libedit2:amd64 (3.1-20210910-1build1) ...
+#6 13.07 Selecting previously unselected package libfido2-1:amd64.
+#6 13.07 Preparing to unpack .../010-libfido2-1_1.10.0-1_amd64.deb ...
+#6 13.07 Unpacking libfido2-1:amd64 (1.10.0-1) ...
+#6 13.10 Selecting previously unselected package libnghttp2-14:amd64.
+#6 13.10 Preparing to unpack .../011-libnghttp2-14_1.43.0-1ubuntu0.5_amd64.deb ...
+#6 13.10 Unpacking libnghttp2-14:amd64 (1.43.0-1ubuntu0.5) ...
+#6 13.12 Selecting previously unselected package libnuma1:amd64.
+#6 13.13 Preparing to unpack .../012-libnuma1_2.0.14-3ubuntu2_amd64.deb ...
+#6 13.13 Unpacking libnuma1:amd64 (2.0.14-3ubuntu2) ...
+#6 13.15 Selecting previously unselected package libpsl5:amd64.
+#6 13.15 Preparing to unpack .../013-libpsl5_0.21.0-1.2build2_amd64.deb ...
+#6 13.15 Unpacking libpsl5:amd64 (0.21.0-1.2build2) ...
+#6 13.18 Selecting previously unselected package libuv1:amd64.
+#6 13.18 Preparing to unpack .../014-libuv1_1.43.0-1ubuntu0.1_amd64.deb ...
+#6 13.18 Unpacking libuv1:amd64 (1.43.0-1ubuntu0.1) ...
+#6 13.20 Selecting previously unselected package libxau6:amd64.
+#6 13.20 Preparing to unpack .../015-libxau6_1%3a1.0.9-1build5_amd64.deb ...
+#6 13.21 Unpacking libxau6:amd64 (1:1.0.9-1build5) ...
+#6 13.23 Selecting previously unselected package libxdmcp6:amd64.
+#6 13.23 Preparing to unpack .../016-libxdmcp6_1%3a1.1.3-0ubuntu5_amd64.deb ...
+#6 13.23 Unpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu5) ...
+#6 13.25 Selecting previously unselected package libxcb1:amd64.
+#6 13.25 Preparing to unpack .../017-libxcb1_1.14-3ubuntu3_amd64.deb ...
+#6 13.25 Unpacking libxcb1:amd64 (1.14-3ubuntu3) ...
+#6 13.27 Selecting previously unselected package libx11-data.
+#6 13.28 Preparing to unpack .../018-libx11-data_2%3a1.7.5-1ubuntu0.4_all.deb ...
+#6 13.28 Unpacking libx11-data (2:1.7.5-1ubuntu0.4) ...
+#6 13.35 Selecting previously unselected package libx11-6:amd64.
+#6 13.35 Preparing to unpack .../019-libx11-6_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
+#6 13.35 Unpacking libx11-6:amd64 (2:1.7.5-1ubuntu0.4) ...
+#6 13.38 Selecting previously unselected package libxext6:amd64.
+#6 13.38 Preparing to unpack .../020-libxext6_2%3a1.3.4-1build1_amd64.deb ...
+#6 13.38 Unpacking libxext6:amd64 (2:1.3.4-1build1) ...
+#6 13.40 Selecting previously unselected package openssh-client.
+#6 13.41 Preparing to unpack .../021-openssh-client_1%3a8.9p1-3ubuntu0.18_amd64.deb ...
+#6 13.41 Unpacking openssh-client (1:8.9p1-3ubuntu0.18) ...
+#6 13.45 Selecting previously unselected package wget.
+#6 13.45 Preparing to unpack .../022-wget_1.21.2-2ubuntu1.5_amd64.deb ...
+#6 13.46 Unpacking wget (1.21.2-2ubuntu1.5) ...
+#6 13.48 Selecting previously unselected package libsigsegv2:amd64.
+#6 13.48 Preparing to unpack .../023-libsigsegv2_2.13-1ubuntu3_amd64.deb ...
+#6 13.48 Unpacking libsigsegv2:amd64 (2.13-1ubuntu3) ...
+#6 13.50 Selecting previously unselected package m4.
+#6 13.51 Preparing to unpack .../024-m4_1.4.18-5ubuntu2_amd64.deb ...
+#6 13.51 Unpacking m4 (1.4.18-5ubuntu2) ...
+#6 13.53 Selecting previously unselected package autoconf.
+#6 13.53 Preparing to unpack .../025-autoconf_2.71-2_all.deb ...
+#6 13.54 Unpacking autoconf (2.71-2) ...
+#6 13.57 Selecting previously unselected package autotools-dev.
+#6 13.58 Preparing to unpack .../026-autotools-dev_20220109.1_all.deb ...
+#6 13.58 Unpacking autotools-dev (20220109.1) ...
+#6 13.60 Selecting previously unselected package automake.
+#6 13.60 Preparing to unpack .../027-automake_1%3a1.16.5-1.3_all.deb ...
+#6 13.61 Unpacking automake (1:1.16.5-1.3) ...
+#6 13.65 Selecting previously unselected package libarchive13:amd64.
+#6 13.66 Preparing to unpack .../028-libarchive13_3.6.0-1ubuntu1.9_amd64.deb ...
+#6 13.66 Unpacking libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
+#6 13.68 Selecting previously unselected package libbrotli1:amd64.
+#6 13.68 Preparing to unpack .../029-libbrotli1_1.0.9-2ubuntu0.1_amd64.deb ...
+#6 13.69 Unpacking libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
+#6 13.71 Selecting previously unselected package librtmp1:amd64.
+#6 13.71 Preparing to unpack .../030-librtmp1_2.4+20151223.gitfa8646d.1-2build4_amd64.deb ...
+#6 13.72 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
+#6 13.74 Selecting previously unselected package libssh-4:amd64.
+#6 13.74 Preparing to unpack .../031-libssh-4_0.9.6-2ubuntu0.22.04.9_amd64.deb ...
+#6 13.74 Unpacking libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+#6 13.77 Selecting previously unselected package libcurl4:amd64.
+#6 13.77 Preparing to unpack .../032-libcurl4_7.81.0-1ubuntu1.30_amd64.deb ...
+#6 13.77 Unpacking libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
+#6 13.79 Selecting previously unselected package libjsoncpp25:amd64.
+#6 13.80 Preparing to unpack .../033-libjsoncpp25_1.9.5-3_amd64.deb ...
+#6 13.80 Unpacking libjsoncpp25:amd64 (1.9.5-3) ...
+#6 13.82 Selecting previously unselected package librhash0:amd64.
+#6 13.82 Preparing to unpack .../034-librhash0_1.4.2-1ubuntu1_amd64.deb ...
+#6 13.82 Unpacking librhash0:amd64 (1.4.2-1ubuntu1) ...
+#6 13.84 Selecting previously unselected package dh-elpa-helper.
+#6 13.85 Preparing to unpack .../035-dh-elpa-helper_2.0.9ubuntu1_all.deb ...
+#6 13.85 Unpacking dh-elpa-helper (2.0.9ubuntu1) ...
+#6 13.87 Selecting previously unselected package emacsen-common.
+#6 13.87 Preparing to unpack .../036-emacsen-common_3.0.4_all.deb ...
+#6 13.88 Unpacking emacsen-common (3.0.4) ...
+#6 13.91 Selecting previously unselected package cmake-data.
+#6 13.91 Preparing to unpack .../037-cmake-data_3.22.1-1ubuntu1.22.04.2_all.deb ...
+#6 13.92 Unpacking cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+#6 14.50 Selecting previously unselected package cmake.
+#6 14.50 Preparing to unpack .../038-cmake_3.22.1-1ubuntu1.22.04.2_amd64.deb ...
+#6 14.50 Unpacking cmake (3.22.1-1ubuntu1.22.04.2) ...
+#6 14.60 Preparing to unpack .../039-g++-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 14.61 Unpacking g++-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 14.81 Preparing to unpack .../040-libstdc++-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 14.81 Unpacking libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 16.18 Preparing to unpack .../041-libasan6_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 16.18 Unpacking libasan6:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 16.26 Preparing to unpack .../042-gcc-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 16.26 Unpacking gcc-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 16.62 Preparing to unpack .../043-libgcc-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 16.62 Unpacking libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 16.88 Preparing to unpack .../044-libtsan0_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 16.88 Unpacking libtsan0:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 16.96 Preparing to unpack .../045-cpp-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 16.96 Unpacking cpp-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 17.14 Preparing to unpack .../046-gcc-11-base_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 17.15 Unpacking gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+#6 17.17 Selecting previously unselected package curl.
+#6 17.17 Preparing to unpack .../047-curl_7.81.0-1ubuntu1.30_amd64.deb ...
+#6 17.17 Unpacking curl (7.81.0-1ubuntu1.30) ...
+#6 17.20 Selecting previously unselected package libgfortran5:amd64.
+#6 17.20 Preparing to unpack .../048-libgfortran5_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 17.20 Unpacking libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 17.23 Selecting previously unselected package libgfortran-11-dev:amd64.
+#6 17.23 Preparing to unpack .../049-libgfortran-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 17.23 Unpacking libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 17.27 Selecting previously unselected package gfortran-11.
+#6 17.27 Preparing to unpack .../050-gfortran-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+#6 17.28 Unpacking gfortran-11 (11.4.0-1ubuntu1~22.04.3) ...
+#6 17.41 Selecting previously unselected package libcurl3-gnutls:amd64.
+#6 17.42 Preparing to unpack .../051-libcurl3-gnutls_7.81.0-1ubuntu1.30_amd64.deb ...
+#6 17.42 Unpacking libcurl3-gnutls:amd64 (7.81.0-1ubuntu1.30) ...
+#6 17.44 Selecting previously unselected package liberror-perl.
+#6 17.44 Preparing to unpack .../052-liberror-perl_0.17029-1_all.deb ...
+#6 17.45 Unpacking liberror-perl (0.17029-1) ...
+#6 17.47 Selecting previously unselected package git-man.
+#6 17.47 Preparing to unpack .../053-git-man_1%3a2.34.1-1ubuntu1.20_all.deb ...
+#6 17.47 Unpacking git-man (1:2.34.1-1ubuntu1.20) ...
+#6 17.51 Selecting previously unselected package git.
+#6 17.51 Preparing to unpack .../054-git_1%3a2.34.1-1ubuntu1.20_amd64.deb ...
+#6 17.52 Unpacking git (1:2.34.1-1ubuntu1.20) ...
+#6 17.66 Selecting previously unselected package libnl-3-200:amd64.
+#6 17.66 Preparing to unpack .../055-libnl-3-200_3.5.0-0.1_amd64.deb ...
+#6 17.66 Unpacking libnl-3-200:amd64 (3.5.0-0.1) ...
+#6 17.69 Selecting previously unselected package libnl-route-3-200:amd64.
+#6 17.69 Preparing to unpack .../056-libnl-route-3-200_3.5.0-0.1_amd64.deb ...
+#6 17.69 Unpacking libnl-route-3-200:amd64 (3.5.0-0.1) ...
+#6 17.72 Selecting previously unselected package libibverbs1:amd64.
+#6 17.72 Preparing to unpack .../057-libibverbs1_39.0-1_amd64.deb ...
+#6 17.72 Unpacking libibverbs1:amd64 (39.0-1) ...
+#6 17.75 Selecting previously unselected package ibverbs-providers:amd64.
+#6 17.75 Preparing to unpack .../058-ibverbs-providers_39.0-1_amd64.deb ...
+#6 17.77 Unpacking ibverbs-providers:amd64 (39.0-1) ...
+#6 17.80 Selecting previously unselected package libcurl4-openssl-dev:amd64.
+#6 17.80 Preparing to unpack .../059-libcurl4-openssl-dev_7.81.0-1ubuntu1.30_amd64.deb ...
+#6 17.80 Unpacking libcurl4-openssl-dev:amd64 (7.81.0-1ubuntu1.30) ...
+#6 17.83 Selecting previously unselected package libevent-2.1-7:amd64.
+#6 17.83 Preparing to unpack .../060-libevent-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.83 Unpacking libevent-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 17.86 Selecting previously unselected package libevent-core-2.1-7:amd64.
+#6 17.86 Preparing to unpack .../061-libevent-core-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.86 Unpacking libevent-core-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 17.88 Selecting previously unselected package libevent-extra-2.1-7:amd64.
+#6 17.89 Preparing to unpack .../062-libevent-extra-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.89 Unpacking libevent-extra-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 17.91 Selecting previously unselected package libevent-pthreads-2.1-7:amd64.
+#6 17.91 Preparing to unpack .../063-libevent-pthreads-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.91 Unpacking libevent-pthreads-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 17.94 Selecting previously unselected package libevent-openssl-2.1-7:amd64.
+#6 17.94 Preparing to unpack .../064-libevent-openssl-2.1-7_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.94 Unpacking libevent-openssl-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 17.96 Selecting previously unselected package libevent-dev.
+#6 17.96 Preparing to unpack .../065-libevent-dev_2.1.12-stable-1ubuntu0.3_amd64.deb ...
+#6 17.96 Unpacking libevent-dev (2.1.12-stable-1ubuntu0.3) ...
+#6 17.99 Selecting previously unselected package libexpat1-dev:amd64.
+#6 18.00 Preparing to unpack .../066-libexpat1-dev_2.4.7-1ubuntu0.13_amd64.deb ...
+#6 18.00 Unpacking libexpat1-dev:amd64 (2.4.7-1ubuntu0.13) ...
+#6 18.03 Selecting previously unselected package libpsm-infinipath1.
+#6 18.03 Preparing to unpack .../067-libpsm-infinipath1_3.3+20.604758e7-6.1_amd64.deb ...
+#6 18.03 Unpacking libpsm-infinipath1 (3.3+20.604758e7-6.1) ...
+#6 18.06 Selecting previously unselected package libpsm2-2.
+#6 18.07 Preparing to unpack .../068-libpsm2-2_11.2.185-1_amd64.deb ...
+#6 18.07 Unpacking libpsm2-2 (11.2.185-1) ...
+#6 18.10 Selecting previously unselected package librdmacm1:amd64.
+#6 18.11 Preparing to unpack .../069-librdmacm1_39.0-1_amd64.deb ...
+#6 18.11 Unpacking librdmacm1:amd64 (39.0-1) ...
+#6 18.13 Selecting previously unselected package libfabric1:amd64.
+#6 18.13 Preparing to unpack .../070-libfabric1_1.11.0-3_amd64.deb ...
+#6 18.13 Unpacking libfabric1:amd64 (1.11.0-3) ...
+#6 18.16 Selecting previously unselected package libhwloc15:amd64.
+#6 18.16 Preparing to unpack .../071-libhwloc15_2.7.0-2ubuntu1_amd64.deb ...
+#6 18.16 Unpacking libhwloc15:amd64 (2.7.0-2ubuntu1) ...
+#6 18.19 Selecting previously unselected package libjs-jquery.
+#6 18.19 Preparing to unpack .../072-libjs-jquery_3.6.0+dfsg+~3.5.13-1_all.deb ...
+#6 18.20 Unpacking libjs-jquery (3.6.0+dfsg+~3.5.13-1) ...
+#6 18.22 Selecting previously unselected package libjs-jquery-ui.
+#6 18.22 Preparing to unpack .../073-libjs-jquery-ui_1.13.1+dfsg-1_all.deb ...
+#6 18.22 Unpacking libjs-jquery-ui (1.13.1+dfsg-1) ...
+#6 18.31 Selecting previously unselected package libltdl7:amd64.
+#6 18.31 Preparing to unpack .../074-libltdl7_2.4.6-15build2_amd64.deb ...
+#6 18.31 Unpacking libltdl7:amd64 (2.4.6-15build2) ...
+#6 18.33 Selecting previously unselected package libltdl-dev:amd64.
+#6 18.33 Preparing to unpack .../075-libltdl-dev_2.4.6-15build2_amd64.deb ...
+#6 18.34 Unpacking libltdl-dev:amd64 (2.4.6-15build2) ...
+#6 18.38 Selecting previously unselected package libnl-3-dev:amd64.
+#6 18.38 Preparing to unpack .../076-libnl-3-dev_3.5.0-0.1_amd64.deb ...
+#6 18.38 Unpacking libnl-3-dev:amd64 (3.5.0-0.1) ...
+#6 18.43 Selecting previously unselected package libnl-route-3-dev:amd64.
+#6 18.43 Preparing to unpack .../077-libnl-route-3-dev_3.5.0-0.1_amd64.deb ...
+#6 18.43 Unpacking libnl-route-3-dev:amd64 (3.5.0-0.1) ...
+#6 18.46 Selecting previously unselected package libopenblas0-pthread:amd64.
+#6 18.46 Preparing to unpack .../078-libopenblas0-pthread_0.3.20+ds-1_amd64.deb ...
+#6 18.46 Unpacking libopenblas0-pthread:amd64 (0.3.20+ds-1) ...
+#6 18.63 Selecting previously unselected package libopenblas0:amd64.
+#6 18.63 Preparing to unpack .../079-libopenblas0_0.3.20+ds-1_amd64.deb ...
+#6 18.63 Unpacking libopenblas0:amd64 (0.3.20+ds-1) ...
+#6 18.65 Selecting previously unselected package libopenblas-pthread-dev:amd64.
+#6 18.65 Preparing to unpack .../080-libopenblas-pthread-dev_0.3.20+ds-1_amd64.deb ...
+#6 18.65 Unpacking libopenblas-pthread-dev:amd64 (0.3.20+ds-1) ...
+#6 18.86 Selecting previously unselected package libopenblas-dev:amd64.
+#6 18.86 Preparing to unpack .../081-libopenblas-dev_0.3.20+ds-1_amd64.deb ...
+#6 18.86 Unpacking libopenblas-dev:amd64 (0.3.20+ds-1) ...
+#6 18.88 Selecting previously unselected package libpciaccess0:amd64.
+#6 18.88 Preparing to unpack .../082-libpciaccess0_0.16-3_amd64.deb ...
+#6 18.89 Unpacking libpciaccess0:amd64 (0.16-3) ...
+#6 18.91 Selecting previously unselected package libxnvctrl0:amd64.
+#6 18.91 Preparing to unpack .../083-libxnvctrl0_620.70.10-1ubuntu1_amd64.deb ...
+#6 18.91 Unpacking libxnvctrl0:amd64 (620.70.10-1ubuntu1) ...
+#6 18.93 Selecting previously unselected package ocl-icd-libopencl1:amd64.
+#6 18.93 Preparing to unpack .../084-ocl-icd-libopencl1_2.2.14-3_amd64.deb ...
+#6 18.94 Unpacking ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+#6 18.96 Selecting previously unselected package libhwloc-plugins:amd64.
+#6 18.96 Preparing to unpack .../085-libhwloc-plugins_2.7.0-2ubuntu1_amd64.deb ...
+#6 18.96 Unpacking libhwloc-plugins:amd64 (2.7.0-2ubuntu1) ...
+#6 18.98 Selecting previously unselected package libpmix2:amd64.
+#6 18.98 Preparing to unpack .../086-libpmix2_4.1.2-2ubuntu1_amd64.deb ...
+#6 18.99 Unpacking libpmix2:amd64 (4.1.2-2ubuntu1) ...
+#6 19.02 Selecting previously unselected package libucx0:amd64.
+#6 19.02 Preparing to unpack .../087-libucx0_1.12.1~rc2-1_amd64.deb ...
+#6 19.02 Unpacking libucx0:amd64 (1.12.1~rc2-1) ...
+#6 19.06 Selecting previously unselected package libopenmpi3:amd64.
+#6 19.06 Preparing to unpack .../088-libopenmpi3_4.1.2-2ubuntu1_amd64.deb ...
+#6 19.06 Unpacking libopenmpi3:amd64 (4.1.2-2ubuntu1) ...
+#6 19.14 Selecting previously unselected package libnuma-dev:amd64.
+#6 19.15 Preparing to unpack .../089-libnuma-dev_2.0.14-3ubuntu2_amd64.deb ...
+#6 19.15 Unpacking libnuma-dev:amd64 (2.0.14-3ubuntu2) ...
+#6 19.17 Selecting previously unselected package libhwloc-dev:amd64.
+#6 19.17 Preparing to unpack .../090-libhwloc-dev_2.7.0-2ubuntu1_amd64.deb ...
+#6 19.17 Unpacking libhwloc-dev:amd64 (2.7.0-2ubuntu1) ...
+#6 19.20 Selecting previously unselected package zlib1g-dev:amd64.
+#6 19.21 Preparing to unpack .../091-zlib1g-dev_1%3a1.2.11.dfsg-2ubuntu9.2_amd64.deb ...
+#6 19.21 Unpacking zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu9.2) ...
+#6 19.23 Selecting previously unselected package libpmix-dev:amd64.
+#6 19.23 Preparing to unpack .../092-libpmix-dev_4.1.2-2ubuntu1_amd64.deb ...
+#6 19.23 Unpacking libpmix-dev:amd64 (4.1.2-2ubuntu1) ...
+#6 19.27 Selecting previously unselected package libpython3.11-stdlib:amd64.
+#6 19.27 Preparing to unpack .../093-libpython3.11-stdlib_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 19.28 Unpacking libpython3.11-stdlib:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 19.38 Selecting previously unselected package libpython3.11:amd64.
+#6 19.39 Preparing to unpack .../094-libpython3.11_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 19.39 Unpacking libpython3.11:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 19.44 Selecting previously unselected package libpython3.11-dev:amd64.
+#6 19.44 Preparing to unpack .../095-libpython3.11-dev_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 19.44 Unpacking libpython3.11-dev:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 19.59 Selecting previously unselected package openmpi-common.
+#6 19.59 Preparing to unpack .../096-openmpi-common_4.1.2-2ubuntu1_all.deb ...
+#6 19.59 Unpacking openmpi-common (4.1.2-2ubuntu1) ...
+#6 19.63 Selecting previously unselected package openmpi-bin.
+#6 19.63 Preparing to unpack .../097-openmpi-bin_4.1.2-2ubuntu1_amd64.deb ...
+#6 19.64 Unpacking openmpi-bin (4.1.2-2ubuntu1) ...
+#6 19.67 Selecting previously unselected package python3-lib2to3.
+#6 19.67 Preparing to unpack .../098-python3-lib2to3_3.10.8-1~22.04_all.deb ...
+#6 19.67 Unpacking python3-lib2to3 (3.10.8-1~22.04) ...
+#6 19.72 Selecting previously unselected package python3-distutils.
+#6 19.72 Preparing to unpack .../099-python3-distutils_3.10.8-1~22.04_all.deb ...
+#6 19.72 Unpacking python3-distutils (3.10.8-1~22.04) ...
+#6 19.76 Selecting previously unselected package python3-setuptools.
+#6 19.76 Preparing to unpack .../100-python3-setuptools_59.6.0-1.2ubuntu0.22.04.3_all.deb ...
+#6 19.76 Unpacking python3-setuptools (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 19.81 Selecting previously unselected package python3-wheel.
+#6 19.82 Preparing to unpack .../101-python3-wheel_0.37.1-2ubuntu0.22.04.1_all.deb ...
+#6 19.82 Unpacking python3-wheel (0.37.1-2ubuntu0.22.04.1) ...
+#6 19.84 Selecting previously unselected package python3-pip.
+#6 19.84 Preparing to unpack .../102-python3-pip_22.0.2+dfsg-1ubuntu0.7_all.deb ...
+#6 19.85 Unpacking python3-pip (22.0.2+dfsg-1ubuntu0.7) ...
+#6 19.99 Selecting previously unselected package python3-pip-whl.
+#6 20.00 Preparing to unpack .../103-python3-pip-whl_22.0.2+dfsg-1ubuntu0.7_all.deb ...
+#6 20.00 Unpacking python3-pip-whl (22.0.2+dfsg-1ubuntu0.7) ...
+#6 20.02 Selecting previously unselected package python3-setuptools-whl.
+#6 20.03 Preparing to unpack .../104-python3-setuptools-whl_59.6.0-1.2ubuntu0.22.04.3_all.deb ...
+#6 20.03 Unpacking python3-setuptools-whl (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 20.05 Selecting previously unselected package python3.11.
+#6 20.05 Preparing to unpack .../105-python3.11_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 20.05 Unpacking python3.11 (3.11.0~rc1-1~22.04.1) ...
+#6 20.08 Selecting previously unselected package python3.11-dev.
+#6 20.08 Preparing to unpack .../106-python3.11-dev_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 20.08 Unpacking python3.11-dev (3.11.0~rc1-1~22.04.1) ...
+#6 20.10 Selecting previously unselected package python3.11-venv.
+#6 20.11 Preparing to unpack .../107-python3.11-venv_3.11.0~rc1-1~22.04.1_amd64.deb ...
+#6 20.11 Unpacking python3.11-venv (3.11.0~rc1-1~22.04.1) ...
+#6 20.13 Selecting previously unselected package libibverbs-dev:amd64.
+#6 20.13 Preparing to unpack .../108-libibverbs-dev_39.0-1_amd64.deb ...
+#6 20.13 Unpacking libibverbs-dev:amd64 (39.0-1) ...
+#6 20.18 Selecting previously unselected package libopenmpi-dev:amd64.
+#6 20.18 Preparing to unpack .../109-libopenmpi-dev_4.1.2-2ubuntu1_amd64.deb ...
+#6 20.20 Unpacking libopenmpi-dev:amd64 (4.1.2-2ubuntu1) ...
+#6 20.52 Setting up media-types (7.0.0) ...
+#6 20.53 Setting up gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 20.53 Setting up libpciaccess0:amd64 (0.16-3) ...
+#6 20.53 Setting up libxau6:amd64 (1:1.0.9-1build5) ...
+#6 20.54 Setting up python3-setuptools-whl (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 20.54 Setting up libpsl5:amd64 (0.21.0-1.2build2) ...
+#6 20.55 Setting up wget (1.21.2-2ubuntu1.5) ...
+#6 20.55 Setting up python3-pip-whl (22.0.2+dfsg-1ubuntu0.7) ...
+#6 20.56 Setting up libcbor0.8:amd64 (0.8.0-2ubuntu1) ...
+#6 20.56 Setting up libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
+#6 20.56 Setting up libnghttp2-14:amd64 (1.43.0-1ubuntu0.5) ...
+#6 20.57 Setting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.57 Setting up libasan6:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 20.58 Setting up liberror-perl (0.17029-1) ...
+#6 20.58 Setting up autotools-dev (20220109.1) ...
+#6 20.58 Setting up libuv1:amd64 (1.43.0-1ubuntu0.1) ...
+#6 20.59 Setting up libexpat1-dev:amd64 (2.4.7-1ubuntu0.13) ...
+#6 20.59 Setting up emacsen-common (3.0.4) ...
+#6 20.63 Setting up libx11-data (2:1.7.5-1ubuntu0.4) ...
+#6 20.63 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
+#6 20.64 Setting up dh-elpa-helper (2.0.9ubuntu1) ...
+#6 20.64 Setting up libsigsegv2:amd64 (2.13-1ubuntu3) ...
+#6 20.64 Setting up libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.65 Setting up libhwloc15:amd64 (2.7.0-2ubuntu1) ...
+#6 20.65 Setting up libevent-core-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 20.66 Setting up libatomic1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.66 Setting up libevent-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 20.66 Setting up libjsoncpp25:amd64 (1.9.5-3) ...
+#6 20.67 Setting up libltdl7:amd64 (2.4.6-15build2) ...
+#6 20.67 Setting up libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+#6 20.67 Setting up libgfortran5:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.68 Setting up libubsan1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.68 Setting up zlib1g-dev:amd64 (1:1.2.11.dfsg-2ubuntu9.2) ...
+#6 20.69 Setting up libnuma1:amd64 (2.0.14-3ubuntu2) ...
+#6 20.69 Setting up libmd0:amd64 (1.0.4-1build1) ...
+#6 20.69 Setting up ocl-icd-libopencl1:amd64 (2.2.14-3) ...
+#6 20.70 Setting up librhash0:amd64 (1.4.2-1ubuntu1) ...
+#6 20.70 Setting up libnl-3-200:amd64 (3.5.0-0.1) ...
+#6 20.71 Setting up libmpdec3:amd64 (2.5.1-2build2) ...
+#6 20.71 Setting up libpsm2-2 (11.2.185-1) ...
+#6 20.71 Setting up openmpi-common (4.1.2-2ubuntu1) ...
+#6 20.72 Setting up libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
+#6 20.72 Setting up git-man (1:2.34.1-1ubuntu1.20) ...
+#6 20.73 Setting up cmake-data (3.22.1-1ubuntu1.22.04.2) ...
+#6 20.77 Setting up libpython3.11-minimal:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 20.77 Setting up curl (7.81.0-1ubuntu1.30) ...
+#6 20.78 Setting up libpsm-infinipath1 (3.3+20.604758e7-6.1) ...
+#6 20.78 update-alternatives: using /usr/lib/libpsm1/libpsm_infinipath.so.1.16 to provide /usr/lib/x86_64-linux-gnu/libpsm_infinipath.so.1 (libpsm_infinipath.so.1) in auto mode
+#6 20.79 Setting up libjs-jquery (3.6.0+dfsg+~3.5.13-1) ...
+#6 20.80 Setting up libfido2-1:amd64 (1.10.0-1) ...
+#6 20.80 Setting up libbsd0:amd64 (0.11.5-1) ...
+#6 20.80 Setting up libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.81 Setting up liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.81 Setting up libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+#6 20.82 Setting up libicu70:amd64 (70.1-2ubuntu1.2) ...
+#6 20.82 Setting up libevent-pthreads-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 20.82 Setting up libtsan0:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 20.83 Setting up python3.11-minimal (3.11.0~rc1-1~22.04.1) ...
+#6 21.58 Setting up cpp-11 (11.4.0-1ubuntu1~22.04.3) ...
+#6 21.61 Setting up libxdmcp6:amd64 (1:1.1.3-0ubuntu5) ...
+#6 21.62 Setting up libevent-extra-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 21.62 Setting up libxcb1:amd64 (1.14-3ubuntu3) ...
+#6 21.62 Setting up libopenblas0-pthread:amd64 (0.3.20+ds-1) ...
+#6 21.63 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 to provide /usr/lib/x86_64-linux-gnu/libblas.so.3 (libblas.so.3-x86_64-linux-gnu) in auto mode
+#6 21.63 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/liblapack.so.3 to provide /usr/lib/x86_64-linux-gnu/liblapack.so.3 (liblapack.so.3-x86_64-linux-gnu) in auto mode
+#6 21.64 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblas.so.0 to provide /usr/lib/x86_64-linux-gnu/libopenblas.so.0 (libopenblas.so.0-x86_64-linux-gnu) in auto mode
+#6 21.64 Setting up libpython3.11-stdlib:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 21.64 Setting up libedit2:amd64 (3.1-20210910-1build1) ...
+#6 21.65 Setting up libevent-openssl-2.1-7:amd64 (2.1.12-stable-1ubuntu0.3) ...
+#6 21.65 Setting up m4 (1.4.18-5ubuntu2) ...
+#6 21.65 Setting up libcurl3-gnutls:amd64 (7.81.0-1ubuntu1.30) ...
+#6 21.66 Setting up libnuma-dev:amd64 (2.0.14-3ubuntu2) ...
+#6 21.66 Setting up libnl-route-3-200:amd64 (3.5.0-0.1) ...
+#6 21.67 Setting up libpython3.10-stdlib:amd64 (3.10.12-1~22.04.19) ...
+#6 21.67 Setting up libjs-jquery-ui (1.13.1+dfsg-1) ...
+#6 21.67 Setting up libcurl4-openssl-dev:amd64 (7.81.0-1ubuntu1.30) ...
+#6 21.68 Setting up libevent-dev (2.1.12-stable-1ubuntu0.3) ...
+#6 21.68 Setting up git (1:2.34.1-1ubuntu1.20) ...
+#6 21.69 Setting up autoconf (2.71-2) ...
+#6 21.70 Setting up libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 21.70 Setting up libnl-3-dev:amd64 (3.5.0-0.1) ...
+#6 21.71 Setting up gcc-11 (11.4.0-1ubuntu1~22.04.3) ...
+#6 21.71 Setting up libopenblas0:amd64 (0.3.20+ds-1) ...
+#6 21.71 Setting up libx11-6:amd64 (2:1.7.5-1ubuntu0.4) ...
+#6 21.72 Setting up libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
+#6 21.72 Setting up libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+#6 21.74 Setting up automake (1:1.16.5-1.3) ...
+#6 21.74 update-alternatives: using /usr/bin/automake-1.16 to provide /usr/bin/automake (automake) in auto mode
+#6 21.74 update-alternatives: warning: skip creation of /usr/share/man/man1/automake.1.gz because associated file /usr/share/man/man1/automake-1.16.1.gz (of link group automake) doesn't exist
+#6 21.74 update-alternatives: warning: skip creation of /usr/share/man/man1/aclocal.1.gz because associated file /usr/share/man/man1/aclocal-1.16.1.gz (of link group automake) doesn't exist
+#6 21.75 Setting up libopenblas-pthread-dev:amd64 (0.3.20+ds-1) ...
+#6 21.75 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so to provide /usr/lib/x86_64-linux-gnu/libblas.so (libblas.so-x86_64-linux-gnu) in auto mode
+#6 21.76 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/liblapack.so to provide /usr/lib/x86_64-linux-gnu/liblapack.so (liblapack.so-x86_64-linux-gnu) in auto mode
+#6 21.76 update-alternatives: using /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblas.so to provide /usr/lib/x86_64-linux-gnu/libopenblas.so (libopenblas.so-x86_64-linux-gnu) in auto mode
+#6 21.76 Setting up python3.11 (3.11.0~rc1-1~22.04.1) ...
+#6 22.45 Setting up libibverbs1:amd64 (39.0-1) ...
+#6 22.50 Setting up python3.10 (3.10.12-1~22.04.19) ...
+#6 23.14 Setting up libpython3.11:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 23.14 Setting up ibverbs-providers:amd64 (39.0-1) ...
+#6 23.18 Setting up libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
+#6 23.18 Setting up libgfortran-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 23.19 Setting up openssh-client (1:8.9p1-3ubuntu0.18) ...
+#6 23.24 update-alternatives: using /usr/bin/ssh to provide /usr/bin/rsh (rsh) in auto mode
+#6 23.24 update-alternatives: warning: skip creation of /usr/share/man/man1/rsh.1.gz because associated file /usr/share/man/man1/ssh.1.gz (of link group rsh) doesn't exist
+#6 23.24 update-alternatives: using /usr/bin/slogin to provide /usr/bin/rlogin (rlogin) in auto mode
+#6 23.24 update-alternatives: warning: skip creation of /usr/share/man/man1/rlogin.1.gz because associated file /usr/share/man/man1/slogin.1.gz (of link group rlogin) doesn't exist
+#6 23.24 update-alternatives: using /usr/bin/scp to provide /usr/bin/rcp (rcp) in auto mode
+#6 23.24 update-alternatives: warning: skip creation of /usr/share/man/man1/rcp.1.gz because associated file /usr/share/man/man1/scp.1.gz (of link group rcp) doesn't exist
+#6 23.25 Setting up libxext6:amd64 (2:1.3.4-1build1) ...
+#6 23.26 Setting up python3 (3.10.6-1~22.04.1) ...
+#6 23.36 Setting up libxnvctrl0:amd64 (620.70.10-1ubuntu1) ...
+#6 23.36 Setting up libnl-route-3-dev:amd64 (3.5.0-0.1) ...
+#6 23.37 Setting up libltdl-dev:amd64 (2.4.6-15build2) ...
+#6 23.37 Setting up libopenblas-dev:amd64 (0.3.20+ds-1) ...
+#6 23.37 Setting up libpython3.11-dev:amd64 (3.11.0~rc1-1~22.04.1) ...
+#6 23.38 Setting up gfortran-11 (11.4.0-1ubuntu1~22.04.3) ...
+#6 23.38 Setting up libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+#6 23.38 Setting up cmake (3.22.1-1ubuntu1.22.04.2) ...
+#6 23.39 Setting up libhwloc-dev:amd64 (2.7.0-2ubuntu1) ...
+#6 23.39 Setting up python3-lib2to3 (3.10.8-1~22.04) ...
+#6 23.60 Setting up python3-pkg-resources (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 23.78 Setting up python3-distutils (3.10.8-1~22.04) ...
+#6 24.02 Setting up librdmacm1:amd64 (39.0-1) ...
+#6 24.02 Setting up libucx0:amd64 (1.12.1~rc2-1) ...
+#6 24.02 Setting up python3-setuptools (59.6.0-1.2ubuntu0.22.04.3) ...
+#6 24.36 Setting up g++-11 (11.4.0-1ubuntu1~22.04.3) ...
+#6 24.37 Setting up python3.11-dev (3.11.0~rc1-1~22.04.1) ...
+#6 24.37 Setting up libibverbs-dev:amd64 (39.0-1) ...
+#6 24.38 Setting up libhwloc-plugins:amd64 (2.7.0-2ubuntu1) ...
+#6 24.38 Setting up python3-wheel (0.37.1-2ubuntu0.22.04.1) ...
+#6 24.52 Setting up python3.11-venv (3.11.0~rc1-1~22.04.1) ...
+#6 24.57 Setting up python3-pip (22.0.2+dfsg-1ubuntu0.7) ...
+#6 25.65 Setting up libfabric1:amd64 (1.11.0-3) ...
+#6 25.65 Setting up libpmix2:amd64 (4.1.2-2ubuntu1) ...
+#6 25.65 Setting up libopenmpi3:amd64 (4.1.2-2ubuntu1) ...
+#6 25.66 Setting up libpmix-dev:amd64 (4.1.2-2ubuntu1) ...
+#6 25.66 Setting up openmpi-bin (4.1.2-2ubuntu1) ...
+#6 25.67 update-alternatives: using /usr/bin/mpirun.openmpi to provide /usr/bin/mpirun (mpirun) in auto mode
+#6 25.67 update-alternatives: warning: skip creation of /usr/share/man/man1/mpirun.1.gz because associated file /usr/share/man/man1/mpirun.openmpi.1.gz (of link group mpirun) doesn't exist
+#6 25.67 update-alternatives: warning: skip creation of /usr/share/man/man1/mpiexec.1.gz because associated file /usr/share/man/man1/mpiexec.openmpi.1.gz (of link group mpirun) doesn't exist
+#6 25.68 update-alternatives: using /usr/bin/mpicc.openmpi to provide /usr/bin/mpicc (mpi) in auto mode
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpicc.1.gz because associated file /usr/share/man/man1/mpicc.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpic++.1.gz because associated file /usr/share/man/man1/mpic++.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpicxx.1.gz because associated file /usr/share/man/man1/mpicxx.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpiCC.1.gz because associated file /usr/share/man/man1/mpiCC.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpif77.1.gz because associated file /usr/share/man/man1/mpif77.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpif90.1.gz because associated file /usr/share/man/man1/mpif90.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 update-alternatives: warning: skip creation of /usr/share/man/man1/mpifort.1.gz because associated file /usr/share/man/man1/mpifort.openmpi.1.gz (of link group mpi) doesn't exist
+#6 25.68 Setting up libopenmpi-dev:amd64 (4.1.2-2ubuntu1) ...
+#6 25.69 update-alternatives: using /usr/lib/x86_64-linux-gnu/openmpi/include to provide /usr/include/x86_64-linux-gnu/mpi (mpi-x86_64-linux-gnu) in auto mode
+#6 25.69 Processing triggers for libc-bin (2.35-0ubuntu3.8) ...
+#6 DONE 26.8s
+
+#7 [ 3/11] RUN update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.11 1  && update-alternatives --install /usr/bin/python  python  /usr/bin/python3.11 1
+#7 0.259 update-alternatives: using /usr/bin/python3.11 to provide /usr/bin/python3 (python3) in auto mode
+#7 0.263 update-alternatives: using /usr/bin/python3.11 to provide /usr/bin/python (python) in auto mode
+#7 DONE 0.3s
+
+#8 [ 4/11] RUN pip3 install --no-cache-dir --upgrade pip setuptools wheel
+#8 1.231 Requirement already satisfied: pip in /usr/lib/python3/dist-packages (22.0.2)
+#8 1.397 Collecting pip
+#8 1.454   Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+#8 1.509      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 36.9 MB/s eta 0:00:00
+#8 1.517 Requirement already satisfied: setuptools in /usr/lib/python3/dist-packages (59.6.0)
+#8 1.849 Collecting setuptools
+#8 1.852   Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+#8 1.857      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 KB 284.2 MB/s eta 0:00:00
+#8 1.862 Requirement already satisfied: wheel in /usr/lib/python3/dist-packages (0.37.1)
+#8 1.909 Collecting wheel
+#8 1.912   Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+#8 1.950 Collecting packaging>=24.0
+#8 1.954   Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#8 1.956      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 KB 264.0 MB/s eta 0:00:00
+#8 2.090 Installing collected packages: setuptools, pip, packaging, wheel
+#8 2.090   Attempting uninstall: setuptools
+#8 2.091     Found existing installation: setuptools 59.6.0
+#8 2.092     Not uninstalling setuptools at /usr/lib/python3/dist-packages, outside environment /usr
+#8 2.093     Can't uninstall 'setuptools'. No files were found to uninstall.
+#8 2.561   Attempting uninstall: pip
+#8 2.561     Found existing installation: pip 22.0.2
+#8 2.563     Not uninstalling pip at /usr/lib/python3/dist-packages, outside environment /usr
+#8 2.563     Can't uninstall 'pip'. No files were found to uninstall.
+#8 3.508   Attempting uninstall: wheel
+#8 3.508     Found existing installation: wheel 0.37.1
+#8 3.510     Not uninstalling wheel at /usr/lib/python3/dist-packages, outside environment /usr
+#8 3.510     Can't uninstall 'wheel'. No files were found to uninstall.
+#8 3.537 Successfully installed packaging-26.4 pip-26.3.1 setuptools-84.2.1 wheel-0.48.0
+#8 3.538 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#8 DONE 3.7s
+
+#9 [ 5/11] RUN pip3 install --no-cache-dir     numpy==2.4.6     scipy==1.17.1     mpi4py==4.1.2     pybind11==3.1.0     qiskit==2.5.2     qiskit-nature==0.8.0     qiskit-ibm-runtime==0.49.0     pyscf==2.14.0     pytest==9.1.1     matplotlib==3.11.2     rdkit==2026.3.6
+#9 0.914 Collecting numpy==2.4.6
+#9 0.961   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#9 1.086 Collecting scipy==1.17.1
+#9 1.093   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#9 1.131 Collecting mpi4py==4.1.2
+#9 1.135   Downloading mpi4py-4.1.2-cp311-cp311-manylinux1_x86_64.manylinux_2_5_x86_64.whl.metadata (16 kB)
+#9 1.147 Collecting pybind11==3.1.0
+#9 1.150   Downloading pybind11-3.1.0-py3-none-any.whl.metadata (10 kB)
+#9 1.196 Collecting qiskit==2.5.2
+#9 1.201   Downloading qiskit-2.5.2-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (14 kB)
+#9 1.212 Collecting qiskit-nature==0.8.0
+#9 1.216   Downloading qiskit_nature-0.8.0-py3-none-any.whl.metadata (8.2 kB)
+#9 1.235 Collecting qiskit-ibm-runtime==0.49.0
+#9 1.239   Downloading qiskit_ibm_runtime-0.49.0-py3-none-any.whl.metadata (23 kB)
+#9 1.270 Collecting pyscf==2.14.0
+#9 1.274   Downloading pyscf-2.14.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#9 1.299 Collecting pytest==9.1.1
+#9 1.312   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+#9 1.447 Collecting matplotlib==3.11.2
+#9 1.450   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+#9 1.507 Collecting rdkit==2026.3.6
+#9 1.511   Downloading rdkit-2026.3.6-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 1.544 Collecting rustworkx>=0.15.0 (from qiskit==2.5.2)
+#9 1.547   Downloading rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+#9 1.556 Collecting dill>=0.3 (from qiskit==2.5.2)
+#9 1.560   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+#9 1.574 Collecting stevedore>=3.0.0 (from qiskit==2.5.2)
+#9 1.577   Downloading stevedore-5.10.0-py3-none-any.whl.metadata (2.3 kB)
+#9 1.589 Collecting typing-extensions (from qiskit==2.5.2)
+#9 1.591   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 1.599 Collecting qiskit-algorithms>=0.4.0 (from qiskit-nature==0.8.0)
+#9 1.605   Downloading qiskit_algorithms-0.4.0-py3-none-any.whl.metadata (4.7 kB)
+#9 1.608 Requirement already satisfied: setuptools>=40.1.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit-nature==0.8.0) (84.2.1)
+#9 1.645 Collecting h5py (from qiskit-nature==0.8.0)
+#9 1.648   Downloading h5py-3.16.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+#9 1.660 Collecting sympy (from qiskit-nature==0.8.0)
+#9 1.662   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#9 1.679 Collecting requests>=2.32.4 (from qiskit-ibm-runtime==0.49.0)
+#9 1.682   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 1.688 Collecting requests-ntlm>=1.1.0 (from qiskit-ibm-runtime==0.49.0)
+#9 1.691   Downloading requests_ntlm-1.3.0-py3-none-any.whl.metadata (2.4 kB)
+#9 1.708 Collecting urllib3>=2.4.0 (from qiskit-ibm-runtime==0.49.0)
+#9 1.710   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 1.719 Collecting python-dateutil>=2.9.0 (from qiskit-ibm-runtime==0.49.0)
+#9 1.722   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#9 1.739 Collecting ibm-platform-services>=0.61.1 (from qiskit-ibm-runtime==0.49.0)
+#9 1.743   Downloading ibm_platform_services-0.77.2-py3-none-any.whl.metadata (9.3 kB)
+#9 1.754 Collecting ibm-quantum-schemas<1,>=0.10.20260723 (from qiskit-ibm-runtime==0.49.0)
+#9 1.760   Downloading ibm_quantum_schemas-0.13.20261016-py3-none-any.whl.metadata (3.1 kB)
+#9 1.865 Collecting pydantic>=2.13.0 (from qiskit-ibm-runtime==0.49.0)
+#9 1.868   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#9 2.005 Collecting pybase64>=1.4.0 (from qiskit-ibm-runtime==0.49.0)
+#9 2.013   Downloading pybase64-1.5.2-cp311-cp311-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl.metadata (11 kB)
+#9 2.022 Collecting samplomatic>=0.18.0 (from qiskit-ibm-runtime==0.49.0)
+#9 2.028   Downloading samplomatic-0.21.0-py3-none-any.whl.metadata (6.7 kB)
+#9 2.041 Collecting iniconfig>=1.0.1 (from pytest==9.1.1)
+#9 2.044   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#9 2.045 Requirement already satisfied: packaging>=22 in ./usr/local/lib/python3.11/dist-packages (from pytest==9.1.1) (26.4)
+#9 2.051 Collecting pluggy<2,>=1.5 (from pytest==9.1.1)
+#9 2.053   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#9 2.066 Collecting pygments>=2.7.2 (from pytest==9.1.1)
+#9 2.069   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#9 2.129 Collecting contourpy>=1.0.1 (from matplotlib==3.11.2)
+#9 2.132   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+#9 2.140 Collecting cycler>=0.10 (from matplotlib==3.11.2)
+#9 2.144   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#9 2.293 Collecting fonttools>=4.28.2 (from matplotlib==3.11.2)
+#9 2.296   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+#9 2.368 Collecting kiwisolver>=1.3.1 (from matplotlib==3.11.2)
+#9 2.373   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#9 2.570 Collecting pillow>=9 (from matplotlib==3.11.2)
+#9 2.573   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#9 2.594 Collecting pyparsing>=3 (from matplotlib==3.11.2)
+#9 2.597   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#9 2.609 Collecting qiskit_qasm3_import<1.0.0,>=0.6.0 (from ibm-quantum-schemas<1,>=0.10.20260723->qiskit-ibm-runtime==0.49.0)
+#9 2.612   Downloading qiskit_qasm3_import-0.6.0-py3-none-any.whl.metadata (7.2 kB)
+#9 2.620 Collecting annotated-types>=0.6.0 (from pydantic>=2.13.0->qiskit-ibm-runtime==0.49.0)
+#9 2.623   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 3.426 Collecting pydantic-core==2.50.5 (from pydantic>=2.13.0->qiskit-ibm-runtime==0.49.0)
+#9 3.445   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 3.452 Collecting typing-inspection>=0.4.4 (from pydantic>=2.13.0->qiskit-ibm-runtime==0.49.0)
+#9 3.455   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 3.465 Collecting openqasm3<2.0,>=0.4 (from openqasm3[parser]<2.0,>=0.4->qiskit_qasm3_import<1.0.0,>=0.6.0->ibm-quantum-schemas<1,>=0.10.20260723->qiskit-ibm-runtime==0.49.0)
+#9 3.468   Downloading openqasm3-1.0.2-py3-none-any.whl.metadata (6.0 kB)
+#9 3.479 Collecting antlr4_python3_runtime<4.14,>=4.7 (from openqasm3[parser]<2.0,>=0.4->qiskit_qasm3_import<1.0.0,>=0.6.0->ibm-quantum-schemas<1,>=0.10.20260723->qiskit-ibm-runtime==0.49.0)
+#9 3.484   Downloading antlr4_python3_runtime-4.13.2-py3-none-any.whl.metadata (304 bytes)
+#9 3.501 Collecting ibm_cloud_sdk_core<4.0.0,>=3.28.1 (from ibm-platform-services>=0.61.1->qiskit-ibm-runtime==0.49.0)
+#9 3.507   Downloading ibm_cloud_sdk_core-3.28.2-py3-none-any.whl.metadata (8.7 kB)
+#9 3.514 Collecting python-dateutil>=2.9.0 (from qiskit-ibm-runtime==0.49.0)
+#9 3.517   Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+#9 3.528 Collecting PyJWT<3.0.0,>=2.11.0 (from ibm_cloud_sdk_core<4.0.0,>=3.28.1->ibm-platform-services>=0.61.1->qiskit-ibm-runtime==0.49.0)
+#9 3.531   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#9 3.539 Collecting six>=1.6 (from python-dateutil>=2.9.0->qiskit-ibm-runtime==0.49.0)
+#9 3.542   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#9 3.551 Collecting tzdata (from python-dateutil>=2.9.0->qiskit-ibm-runtime==0.49.0)
+#9 3.554   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 3.689 Collecting charset_normalizer<4,>=2 (from requests>=2.32.4->qiskit-ibm-runtime==0.49.0)
+#9 3.692   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#9 3.703 Collecting idna<4,>=2.5 (from requests>=2.32.4->qiskit-ibm-runtime==0.49.0)
+#9 3.708   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#9 3.723 Collecting certifi>=2023.5.7 (from requests>=2.32.4->qiskit-ibm-runtime==0.49.0)
+#9 3.727   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#9 3.946 Collecting cryptography>=1.3 (from requests-ntlm>=1.1.0->qiskit-ibm-runtime==0.49.0)
+#9 3.949   Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+#9 3.973 Collecting pyspnego>=0.4.0 (from requests-ntlm>=1.1.0->qiskit-ibm-runtime==0.49.0)
+#9 3.976   Downloading pyspnego-0.13.0-py3-none-any.whl.metadata (4.6 kB)
+#9 4.118 Collecting cffi>=2.0.0 (from cryptography>=1.3->requests-ntlm>=1.1.0->qiskit-ibm-runtime==0.49.0)
+#9 4.121   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#9 4.128 Collecting pycparser (from cffi>=2.0.0->cryptography>=1.3->requests-ntlm>=1.1.0->qiskit-ibm-runtime==0.49.0)
+#9 4.131   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#9 4.383 Collecting orjson>=3.9.0 (from samplomatic>=0.18.0->qiskit-ibm-runtime==0.49.0)
+#9 4.386   Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (42 kB)
+#9 4.409 Collecting mpmath<1.4,>=1.1.0 (from sympy->qiskit-nature==0.8.0)
+#9 4.411   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#9 4.426 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+#9 4.466    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 482.4 MB/s  0:00:00
+#9 4.469 Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+#9 4.539    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 519.2 MB/s  0:00:00
+#9 4.544 Downloading mpi4py-4.1.2-cp311-cp311-manylinux1_x86_64.manylinux_2_5_x86_64.whl (1.3 MB)
+#9 4.548    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 522.9 MB/s  0:00:00
+#9 4.551 Downloading pybind11-3.1.0-py3-none-any.whl (319 kB)
+#9 4.555 Downloading qiskit-2.5.2-cp310-abi3-manylinux_2_28_x86_64.whl (9.8 MB)
+#9 4.597    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.8/9.8 MB 236.7 MB/s  0:00:00
+#9 4.602 Downloading qiskit_nature-0.8.0-py3-none-any.whl (2.2 MB)
+#9 4.619    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 156.6 MB/s  0:00:00
+#9 4.623 Downloading qiskit_ibm_runtime-0.49.0-py3-none-any.whl (2.0 MB)
+#9 4.635    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 171.8 MB/s  0:00:00
+#9 4.639 Downloading pyscf-2.14.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (52.8 MB)
+#9 4.880    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.8/52.8 MB 220.2 MB/s  0:00:00
+#9 4.883 Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+#9 4.886 Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+#9 4.907    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 525.8 MB/s  0:00:00
+#9 4.913 Downloading rdkit-2026.3.6-cp311-cp311-manylinux_2_28_x86_64.whl (38.2 MB)
+#9 5.157    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 38.2/38.2 MB 158.9 MB/s  0:00:00
+#9 5.162 Downloading ibm_quantum_schemas-0.13.20261016-py3-none-any.whl (122 kB)
+#9 5.165 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#9 5.168 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#9 5.171 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 5.178    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 502.4 MB/s  0:00:00
+#9 5.181 Downloading qiskit_qasm3_import-0.6.0-py3-none-any.whl (29 kB)
+#9 5.183 Downloading openqasm3-1.0.2-py3-none-any.whl (551 kB)
+#9 5.187    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 551.8/551.8 kB 469.0 MB/s  0:00:00
+#9 5.189 Downloading antlr4_python3_runtime-4.13.2-py3-none-any.whl (144 kB)
+#9 5.192 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 5.195 Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+#9 5.198 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#9 5.200 Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+#9 5.203 Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+#9 5.218    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 534.0 MB/s  0:00:00
+#9 5.220 Downloading h5py-3.16.0-cp311-cp311-manylinux_2_28_x86_64.whl (5.0 MB)
+#9 5.232    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 532.8 MB/s  0:00:00
+#9 5.241 Downloading ibm_platform_services-0.77.2-py3-none-any.whl (412 kB)
+#9 5.244 Downloading ibm_cloud_sdk_core-3.28.2-py3-none-any.whl (77 kB)
+#9 5.246 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#9 5.249 Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+#9 5.252 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 5.254 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#9 5.257 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#9 5.259 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 5.262 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#9 5.265 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#9 5.267 Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+#9 5.272    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 534.3 MB/s  0:00:00
+#9 5.274 Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#9 5.289    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 539.3 MB/s  0:00:00
+#9 5.292 Downloading pybase64-1.5.2-cp311-cp311-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (94 kB)
+#9 5.294 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#9 5.299    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 545.9 MB/s  0:00:00
+#9 5.301 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#9 5.304 Downloading qiskit_algorithms-0.4.0-py3-none-any.whl (327 kB)
+#9 5.309 Downloading requests_ntlm-1.3.0-py3-none-any.whl (6.6 kB)
+#9 5.311 Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+#9 5.322    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 541.3 MB/s  0:00:00
+#9 5.325 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+#9 5.330 Downloading pyspnego-0.13.0-py3-none-any.whl (133 kB)
+#9 5.333 Downloading rustworkx-0.18.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.4 MB)
+#9 5.339    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 528.6 MB/s  0:00:00
+#9 5.344 Downloading samplomatic-0.21.0-py3-none-any.whl (234 kB)
+#9 5.346 Downloading orjson-3.13.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+#9 5.349 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#9 5.351 Downloading stevedore-5.10.0-py3-none-any.whl (56 kB)
+#9 5.354 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 5.357 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 5.360 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#9 5.363 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#9 5.377    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 510.7 MB/s  0:00:00
+#9 5.380 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#9 5.383    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 512.0 MB/s  0:00:00
+#9 5.386 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 5.959 Installing collected packages: openqasm3, mpmath, antlr4_python3_runtime, urllib3, tzdata, typing-extensions, sympy, stevedore, six, pyparsing, PyJWT, pygments, pycparser, pybind11, pybase64, pluggy, pillow, orjson, numpy, mpi4py, kiwisolver, iniconfig, idna, fonttools, dill, cycler, charset_normalizer, certifi, annotated-types, typing-inspection, scipy, rustworkx, requests, rdkit, python-dateutil, pytest, pydantic-core, h5py, contourpy, cffi, qiskit, pyscf, pydantic, matplotlib, ibm_cloud_sdk_core, cryptography, samplomatic, qiskit_qasm3_import, qiskit-algorithms, pyspnego, ibm-platform-services, requests-ntlm, qiskit-nature, ibm-quantum-schemas, qiskit-ibm-runtime
+#9 31.34 
+#9 31.35 Successfully installed PyJWT-2.15.1 annotated-types-0.8.0 antlr4_python3_runtime-4.13.2 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 contourpy-1.3.3 cryptography-51.0.1 cycler-0.12.1 dill-0.4.1 fonttools-4.69.1 h5py-3.16.0 ibm-platform-services-0.77.2 ibm-quantum-schemas-0.13.20261016 ibm_cloud_sdk_core-3.28.2 idna-3.22 iniconfig-2.3.1 kiwisolver-1.5.1 matplotlib-3.11.2 mpi4py-4.1.2 mpmath-1.3.0 numpy-2.4.6 openqasm3-1.0.2 orjson-3.13.0 pillow-13.0.0 pluggy-1.7.0 pybase64-1.5.2 pybind11-3.1.0 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.0 pyparsing-3.3.3 pyscf-2.14.0 pyspnego-0.13.0 pytest-9.1.1 python-dateutil-3.0.0 qiskit-2.5.2 qiskit-algorithms-0.4.0 qiskit-ibm-runtime-0.49.0 qiskit-nature-0.8.0 qiskit_qasm3_import-0.6.0 rdkit-2026.3.6 requests-2.34.2 requests-ntlm-1.3.0 rustworkx-0.18.1 samplomatic-0.21.0 scipy-1.17.1 six-1.17.0 stevedore-5.10.0 sympy-1.14.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0
+#9 31.35 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 DONE 32.3s
+
+#10 [ 6/11] RUN pip3 install --no-cache-dir cupy-cuda12x==14.2.0
+#10 0.822 Collecting cupy-cuda12x==14.2.0
+#10 0.875   Downloading cupy_cuda12x-14.2.0-cp311-cp311-manylinux2014_x86_64.whl.metadata (2.8 kB)
+#10 0.879 Requirement already satisfied: numpy<2.6,>=2.0 in ./usr/local/lib/python3.11/dist-packages (from cupy-cuda12x==14.2.0) (2.4.6)
+#10 0.886 Collecting cuda-pathfinder==1.*,>=1.3.4 (from cupy-cuda12x==14.2.0)
+#10 0.889   Downloading cuda_pathfinder-1.9.1-py3-none-any.whl.metadata (1.9 kB)
+#10 0.896 Downloading cupy_cuda12x-14.2.0-cp311-cp311-manylinux2014_x86_64.whl (136.6 MB)
+#10 1.732    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 136.6/136.6 MB 168.0 MB/s  0:00:00
+#10 1.735 Downloading cuda_pathfinder-1.9.1-py3-none-any.whl (63 kB)
+#10 1.971 Installing collected packages: cuda-pathfinder, cupy-cuda12x
+#10 4.764 
+#10 4.773 Successfully installed cuda-pathfinder-1.9.1 cupy-cuda12x-14.2.0
+#10 4.774 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 DONE 5.0s
+
+#11 [ 7/11] RUN AER_THRUST_BACKEND=CUDA pip3 install --no-cache-dir qiskit-aer==0.17.2 --no-binary qiskit-aer
+#11 0.765 Collecting qiskit-aer==0.17.2
+#11 0.861   Downloading qiskit_aer-0.17.2.tar.gz (6.6 MB)
+#11 0.988      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 68.4 MB/s  0:00:00
+#11 1.136   Installing build dependencies: started
+#11 10.24   Installing build dependencies: finished with status 'done'
+#11 10.24   Getting requirements to build wheel: started
+#11 10.81   Getting requirements to build wheel: finished with status 'done'
+#11 10.81   Preparing metadata (pyproject.toml): started
+#11 11.13   Preparing metadata (pyproject.toml): finished with status 'done'
+#11 11.13 Requirement already satisfied: qiskit>=1.1.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit-aer==0.17.2) (2.5.2)
+#11 11.14 Requirement already satisfied: numpy>=1.16.3 in ./usr/local/lib/python3.11/dist-packages (from qiskit-aer==0.17.2) (2.4.6)
+#11 11.14 Requirement already satisfied: scipy>=1.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit-aer==0.17.2) (1.17.1)
+#11 11.20 Collecting psutil>=5 (from qiskit-aer==0.17.2)
+#11 11.20   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+#11 11.21 Requirement already satisfied: python-dateutil>=2.8.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit-aer==0.17.2) (3.0.0)
+#11 11.21 Requirement already satisfied: six>=1.6 in ./usr/local/lib/python3.11/dist-packages (from python-dateutil>=2.8.0->qiskit-aer==0.17.2) (1.17.0)
+#11 11.21 Requirement already satisfied: tzdata in ./usr/local/lib/python3.11/dist-packages (from python-dateutil>=2.8.0->qiskit-aer==0.17.2) (2026.6)
+#11 11.21 Requirement already satisfied: rustworkx>=0.15.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit>=1.1.0->qiskit-aer==0.17.2) (0.18.1)
+#11 11.21 Requirement already satisfied: dill>=0.3 in ./usr/local/lib/python3.11/dist-packages (from qiskit>=1.1.0->qiskit-aer==0.17.2) (0.4.1)
+#11 11.21 Requirement already satisfied: stevedore>=3.0.0 in ./usr/local/lib/python3.11/dist-packages (from qiskit>=1.1.0->qiskit-aer==0.17.2) (5.10.0)
+#11 11.22 Requirement already satisfied: typing-extensions in ./usr/local/lib/python3.11/dist-packages (from qiskit>=1.1.0->qiskit-aer==0.17.2) (4.16.0)
+#11 11.23 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+#11 11.24 Building wheels for collected packages: qiskit-aer
+#11 11.24   Building wheel for qiskit-aer (pyproject.toml): started
+#11 538.0   Building wheel for qiskit-aer (pyproject.toml): still running...
+#11 540.1   Building wheel for qiskit-aer (pyproject.toml): finished with status 'done'
+#11 540.1   Created wheel for qiskit-aer: filename=qiskit_aer-0.17.2-cp311-cp311-linux_x86_64.whl size=7183141 sha256=99c2d1d751cf9247394cedc88578a594e8973ad8ff1f46b765a64838e83a21df
+#11 540.1   Stored in directory: /tmp/pip-ephem-wheel-cache-xvpxuuu0/wheels/ec/3a/47/92fcb668adef17ac19453ee1253737be899eee7c60df155e98
+#11 540.1 Successfully built qiskit-aer
+#11 540.1 Installing collected packages: psutil, qiskit-aer
+#11 540.4 
+#11 540.4 Successfully installed psutil-7.2.2 qiskit-aer-0.17.2
+#11 540.4 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#11 DONE 540.9s
+
+#12 [ 8/11] RUN pip3 install --no-cache-dir     pennylane==0.45.1     pennylane-lightning==0.45.0     pennylane-lightning-gpu==0.45.0
+#12 0.717 Collecting pennylane==0.45.1
+#12 0.769   Downloading pennylane-0.45.1-py3-none-any.whl.metadata (10 kB)
+#12 0.856 Collecting pennylane-lightning==0.45.0
+#12 0.862   Downloading pennylane_lightning-0.45.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+#12 0.887 Collecting pennylane-lightning-gpu==0.45.0
+#12 0.892   Downloading pennylane_lightning_gpu-0.45.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (11 kB)
+#12 0.895 Requirement already satisfied: scipy in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (1.17.1)
+#12 0.912 Collecting networkx (from pennylane==0.45.1)
+#12 0.916   Downloading networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+#12 0.923 Requirement already satisfied: rustworkx>=0.14.0 in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (0.18.1)
+#12 0.930 Collecting autograd<1.9 (from pennylane==0.45.1)
+#12 0.935   Downloading autograd-1.8.0-py3-none-any.whl.metadata (7.5 kB)
+#12 0.941 Collecting appdirs (from pennylane==0.45.1)
+#12 0.944   Downloading appdirs-1.4.4-py2.py3-none-any.whl.metadata (9.0 kB)
+#12 0.955 Collecting autoray==0.8.4 (from pennylane==0.45.1)
+#12 0.960   Downloading autoray-0.8.4-py3-none-any.whl.metadata (6.1 kB)
+#12 0.979 Collecting cachetools (from pennylane==0.45.1)
+#12 0.982   Downloading cachetools-8.0.5-py3-none-any.whl.metadata (5.6 kB)
+#12 0.985 Requirement already satisfied: requests in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (2.34.2)
+#12 0.997 Collecting tomlkit (from pennylane==0.45.1)
+#12 1.000   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+#12 1.001 Requirement already satisfied: typing_extensions in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (4.16.0)
+#12 1.002 Requirement already satisfied: packaging in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (26.4)
+#12 1.008 Collecting diastatic-malt (from pennylane==0.45.1)
+#12 1.013   Downloading diastatic_malt-2.15.3-py3-none-any.whl.metadata (2.9 kB)
+#12 1.014 Requirement already satisfied: numpy>=2.0 in ./usr/local/lib/python3.11/dist-packages (from pennylane==0.45.1) (2.4.6)
+#12 1.020 Collecting gast (from pennylane==0.45.1)
+#12 1.023   Downloading gast-0.7.0-py3-none-any.whl.metadata (1.5 kB)
+#12 1.065 Collecting scipy-openblas32>=0.3.26 (from pennylane-lightning==0.45.0)
+#12 1.070   Downloading scipy_openblas32-0.3.34.481.6-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (56 kB)
+#12 1.086 Collecting custatevec-cu12 (from pennylane-lightning-gpu==0.45.0)
+#12 1.090   Downloading custatevec_cu12-1.15.1-py3-none-manylinux2014_x86_64.whl.metadata (2.4 kB)
+#12 1.098 Collecting nvidia-nvjitlink-cu12 (from pennylane-lightning-gpu==0.45.0)
+#12 1.101   Downloading nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+#12 1.110 Collecting nvidia-cusparse-cu12 (from pennylane-lightning-gpu==0.45.0)
+#12 1.113   Downloading nvidia_cusparse_cu12-12.5.10.65-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+#12 1.122 Collecting nvidia-cublas-cu12 (from pennylane-lightning-gpu==0.45.0)
+#12 1.126   Downloading nvidia_cublas_cu12-12.9.3.13-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+#12 1.134 Collecting nvidia-cuda-runtime-cu12 (from pennylane-lightning-gpu==0.45.0)
+#12 1.137   Downloading nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+#12 1.149 Collecting termcolor (from diastatic-malt->pennylane==0.45.1)
+#12 1.152   Downloading termcolor-3.4.0-py3-none-any.whl.metadata (8.1 kB)
+#12 1.162 Collecting nvidia-cuda-nvrtc-cu12 (from nvidia-cublas-cu12->pennylane-lightning-gpu==0.45.0)
+#12 1.165   Downloading nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+#12 1.169 Requirement already satisfied: charset_normalizer<4,>=2 in ./usr/local/lib/python3.11/dist-packages (from requests->pennylane==0.45.1) (3.5.3)
+#12 1.170 Requirement already satisfied: idna<4,>=2.5 in ./usr/local/lib/python3.11/dist-packages (from requests->pennylane==0.45.1) (3.22)
+#12 1.170 Requirement already satisfied: urllib3<3,>=1.26 in ./usr/local/lib/python3.11/dist-packages (from requests->pennylane==0.45.1) (2.8.0)
+#12 1.171 Requirement already satisfied: certifi>=2023.5.7 in ./usr/local/lib/python3.11/dist-packages (from requests->pennylane==0.45.1) (2026.11.20)
+#12 1.186 Downloading pennylane-0.45.1-py3-none-any.whl (5.4 MB)
+#12 1.225    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 160.5 MB/s  0:00:00
+#12 1.231 Downloading pennylane_lightning-0.45.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (25.5 MB)
+#12 1.376    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 25.5/25.5 MB 179.0 MB/s  0:00:00
+#12 1.382 Downloading pennylane_lightning_gpu-0.45.0-cp311-cp311-manylinux_2_28_x86_64.whl (924 kB)
+#12 1.389    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 924.9/924.9 kB 158.3 MB/s  0:00:00
+#12 1.402 Downloading autoray-0.8.4-py3-none-any.whl (937 kB)
+#12 1.406    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 937.5/937.5 kB 492.4 MB/s  0:00:00
+#12 1.410 Downloading autograd-1.8.0-py3-none-any.whl (51 kB)
+#12 1.418 Downloading scipy_openblas32-0.3.34.481.6-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.9 MB)
+#12 1.459    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.9/7.9 MB 199.1 MB/s  0:00:00
+#12 1.463 Downloading appdirs-1.4.4-py2.py3-none-any.whl (9.6 kB)
+#12 1.466 Downloading cachetools-8.0.5-py3-none-any.whl (19 kB)
+#12 1.478 Downloading custatevec_cu12-1.15.1-py3-none-manylinux2014_x86_64.whl (73.2 MB)
+#12 2.123    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.2/73.2 MB 113.5 MB/s  0:00:00
+#12 2.129 Downloading diastatic_malt-2.15.3-py3-none-any.whl (167 kB)
+#12 2.133 Downloading gast-0.7.0-py3-none-any.whl (22 kB)
+#12 2.136 Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+#12 2.143    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 406.0 MB/s  0:00:00
+#12 2.152 Downloading nvidia_cublas_cu12-12.9.3.13-py3-none-manylinux_2_27_x86_64.whl (581.2 MB)
+#12 6.113    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 581.2/581.2 MB 133.2 MB/s  0:00:03
+#12 6.120 Downloading nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (89.6 MB)
+#12 6.908    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.6/89.6 MB 113.7 MB/s  0:00:00
+#12 6.916 Downloading nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.5 MB)
+#12 6.933    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 217.0 MB/s  0:00:00
+#12 6.941 Downloading nvidia_cusparse_cu12-12.5.10.65-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (366.5 MB)
+#12 9.346    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 366.5/366.5 MB 144.6 MB/s  0:00:02
+#12 9.349 Downloading nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.7 MB)
+#12 9.638    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.7/39.7 MB 138.2 MB/s  0:00:00
+#12 9.641 Downloading termcolor-3.4.0-py3-none-any.whl (11 kB)
+#12 9.645 Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+#12 10.70 Installing collected packages: custatevec-cu12, appdirs, tomlkit, termcolor, scipy-openblas32, nvidia-nvjitlink-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, networkx, gast, cachetools, autoray, autograd, nvidia-cusparse-cu12, nvidia-cublas-cu12, diastatic-malt, pennylane-lightning, pennylane, pennylane-lightning-gpu
+#12 28.43 
+#12 28.44 Successfully installed appdirs-1.4.4 autograd-1.8.0 autoray-0.8.4 cachetools-8.0.5 custatevec-cu12-1.15.1 diastatic-malt-2.15.3 gast-0.7.0 networkx-3.6.1 nvidia-cublas-cu12-12.9.3.13 nvidia-cuda-nvrtc-cu12-12.9.86 nvidia-cuda-runtime-cu12-12.9.79 nvidia-cusparse-cu12-12.5.10.65 nvidia-nvjitlink-cu12-12.9.86 pennylane-0.45.1 pennylane-lightning-0.45.0 pennylane-lightning-gpu-0.45.0 scipy-openblas32-0.3.34.481.6 termcolor-3.4.0 tomlkit-0.15.3
+#12 28.44 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#12 DONE 29.5s
+
+#13 [ 9/11] WORKDIR /workspace
+#13 DONE 0.1s
+
+#14 [10/11] COPY . /workspace
+#14 DONE 0.1s
+
+#15 [11/11] RUN mkdir -p build && cd build &&     cmake ..       -DPython_EXECUTABLE=/usr/bin/python3.11       -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc       -DCMAKE_CUDA_ARCHITECTURES="70;75;80;86;89;90"       -DCMAKE_BUILD_TYPE=Release     && make -j$(nproc)
+#15 0.257 -- The CXX compiler identification is GNU 11.4.0
+#15 3.209 -- The CUDA compiler identification is NVIDIA 12.6.85
+#15 3.217 -- Detecting CXX compiler ABI info
+#15 3.315 -- Detecting CXX compiler ABI info - done
+#15 3.323 -- Check for working CXX compiler: /usr/bin/c++ - skipped
+#15 3.323 -- Detecting CXX compile features
+#15 3.323 -- Detecting CXX compile features - done
+#15 3.327 -- Detecting CUDA compiler ABI info
+#15 6.195 -- Detecting CUDA compiler ABI info - done
+#15 6.236 -- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+#15 6.237 -- Detecting CUDA compile features
+#15 6.237 -- Detecting CUDA compile features - done
+#15 6.238 -- [VQE] CUDA found (/usr/local/cuda/bin/nvcc) — building with GPU support
+#15 6.767 -- Found Python: /usr/bin/python3.11 (found suitable version "3.11.0", minimum required is "3.11") found components: Interpreter Development.Module 
+#15 6.825 -- Found pybind11: /usr/local/lib/python3.11/dist-packages/pybind11/include (found version "3.1.0")
+#15 8.035 -- Found MPI_CXX: /usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi_cxx.so (found version "3.1") 
+#15 8.036 -- Found MPI: TRUE (found version "3.1")  
+#15 8.050 -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+#15 22.55 -- Using the multi-header code from /workspace/build/_deps/nlohmann_json-src/include/
+#15 22.55 -- Configuring done
+#15 22.56 -- Generating done
+#15 22.56 -- Build files have been written to: /workspace/build
+#15 22.61 [ 16%] Building CXX object CMakeFiles/hpc_core.dir/src/dispatcher/bridge.cpp.o
+#15 22.61 [ 50%] Building CXX object CMakeFiles/hpc_core.dir/src/dispatcher/dispatcher.cpp.o
+#15 22.61 [ 50%] Building CXX object CMakeFiles/hpc_core.dir/src/dispatcher/qpu_client.cpp.o
+#15 22.61 [ 66%] Building CUDA object CMakeFiles/hpc_core.dir/src/classical/cuda/kernel.cu.o
+#15 22.62 nvcc warning : incompatible redefinition for option 'optimize', the last value of this option was used
+#15 31.39 [ 83%] Linking CUDA device code CMakeFiles/hpc_core.dir/cmake_device_link.o
+#15 31.53 [100%] Linking CXX shared module hpc_core.cpython-311-x86_64-linux-gnu.so
+#15 31.67 [100%] Built target hpc_core
+#15 DONE 31.7s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 81.8s done
+#16 exporting manifest sha256:9da20e5e879444ea37934239e8ab870674e603ed0e98315f5d7769f5b5f1201e done
+#16 exporting config sha256:7ada62062bef13ec1bed36e07cbed9c4fa49f1d633532ec650a994e33c874037 done
+#16 exporting attestation manifest sha256:d9cd073c8aaea71e2549272643296aaddffd20fe6205d7f5cbe81d07324f9014 0.0s done
+#16 exporting manifest list sha256:826f71356f2133ecc6fe97c82e87cc7244490ef0b4578346f9c8bd0ffcea4abb done
+#16 naming to docker.io/library/vqe-mpi-gpu:latest done
+#16 unpacking to docker.io/library/vqe-mpi-gpu:latest
+#16 unpacking to docker.io/library/vqe-mpi-gpu:latest 53.7s done
+#16 DONE 135.5s
+
+ [33m1 warning found (use docker --debug to expand):
+[0m - SecretsUsedInArgOrEnv: Do not use ARG or ENV instructions for sensitive data (ENV "IBM_QUANTUM_TOKEN") (line 97)
+[Make] Build complete.
