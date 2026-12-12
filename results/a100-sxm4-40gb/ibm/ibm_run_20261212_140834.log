@@ -1,0 +1,103 @@
+[    0.00s] Log started
+[Config] GPU= requested 
+[Config] Backend= ibm_cloud 
+[Config] WARNING: This run submits real jobs to IBM Quantum.
+ Each iteration incurs QPU time. Monitor usage at  https://quantum.cloud.ibm.com 
+
+
+[Chemistry:H2] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:H2] [+   0.1s] second_q_op() + JW mapping
+[Chemistry:H2] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:H2] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:H2] [+   0.3s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:H2] [+   0.3s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:H2] [+   0.3s] prepare() complete
+[Chemistry:H2] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[  305.34s] Log closed
+:H2] [+   0.3s] prepare() complete
+[Chemistry:H2] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+[IBM] Connecting to ibm_marrakesh (us-east) ...
+[IBM] Ansatz transpiled: 156 physical qubits, depth 92
+[IBM] EstimatorV2 ready (4096 shots)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelaq7amn1s73arpni0, classical work proceeding...
+[IBM] Job completed in 35.2s (T_accel=0.02s, residual_wait=35.2s, M=0.0004)
+[IBM] Classical SV estimate: E+=-0.038094, E-=-0.035420
+[IBM] QPU measured: E+=-0.148411, E-=-0.147696
+Iter 0001/10 | E: -0.148054 | Δ: inf | M: 0.0004 | iter= 35.19s | ETA: 5m16s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelb1namn1s73arpnp0, classical work proceeding...
+[IBM] Job completed in 29.6s (T_accel=0.00s, residual_wait=29.6s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.044870, E-=-0.023828
+[IBM] QPU measured: E+=-0.138786, E-=-0.127401
+Iter 0002/10 | E: -0.133093 | Δ: 1.50e-02 | M: 0.0002 | iter= 29.56s | ETA: 4m41s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelb95orb1c738u3j10, classical work proceeding...
+[IBM] Job completed in 30.1s (T_accel=0.00s, residual_wait=30.1s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.052353, E-=-0.033219
+[IBM] QPU measured: E+=-0.139696, E-=-0.122564
+Iter 0003/10 | E: -0.131130 | Δ: 1.96e-03 | M: 0.0002 | iter= 30.07s | ETA: 3m30s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelbgnamn1s73arpodg, classical work proceeding...
+[IBM] Job completed in 29.3s (T_accel=0.00s, residual_wait=29.3s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.007917, E-=-0.043434
+[IBM] QPU measured: E+=-0.092046, E-=-0.120895
+Iter 0004/10 | E: -0.106470 | Δ: 2.47e-02 | M: 0.0002 | iter= 29.26s | ETA: 3m00s | Path: IBM QPU + Classical SV (async)
+[RESILIENCE] Iteration 4: Global theta state checkpointed at path checkpoints/H2_ibm_seed42/checkpoint_iter_0004.npy (every 4 iters, retaining last 5). 
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelbnvamn1s73arpokg, classical work proceeding...
+[IBM] Job completed in 29.9s (T_accel=0.00s, residual_wait=29.9s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.025272, E-=-0.066500
+[IBM] QPU measured: E+=-0.126727, E-=-0.156280
+Iter 0005/10 | E: -0.141503 | Δ: 3.50e-02 | M: 0.0002 | iter= 29.93s | ETA: 2m29s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelbvfamn1s73arpos0, classical work proceeding...
+[IBM] Job completed in 29.9s (T_accel=0.00s, residual_wait=29.9s, M=0.0001)
+[IBM] Classical SV estimate: E+=-0.055840, E-=-0.031036
+[IBM] QPU measured: E+=-0.134972, E-=-0.142619
+Iter 0006/10 | E: -0.138795 | Δ: 2.71e-03 | M: 0.0001 | iter= 29.90s | ETA: 1m59s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelc6torb1c738u3k50, classical work proceeding...
+[IBM] Job completed in 29.5s (T_accel=0.00s, residual_wait=29.5s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.048593, E-=-0.045349
+[IBM] QPU measured: E+=-0.138270, E-=-0.127605
+Iter 0007/10 | E: -0.132938 | Δ: 5.86e-03 | M: 0.0002 | iter= 29.51s | ETA: 1m29s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelce0m0k8s738moc00, classical work proceeding...
+[IBM] Job completed in 31.4s (T_accel=0.00s, residual_wait=31.4s, M=0.0001)
+[IBM] Classical SV estimate: E+=-0.053221, E-=-0.032855
+[IBM] QPU measured: E+=-0.132452, E-=-0.117872
+Iter 0008/10 | E: -0.125162 | Δ: 7.78e-03 | M: 0.0001 | iter= 31.38s | ETA: 0m59s | Path: IBM QPU + Classical SV (async)
+[RESILIENCE] Iteration 8: Global theta state checkpointed at path checkpoints/H2_ibm_seed42/checkpoint_iter_0008.npy (every 4 iters, retaining last 5). 
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelclt97ukc738spkmg, classical work proceeding...
+[IBM] Job completed in 29.9s (T_accel=0.00s, residual_wait=29.9s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.020712, E-=-0.076145
+[IBM] QPU measured: E+=-0.104011, E-=-0.160679
+Iter 0009/10 | E: -0.132345 | Δ: 7.18e-03 | M: 0.0002 | iter= 29.93s | ETA: 0m29s | Path: IBM QPU + Classical SV (async)
+[IBM] Submitting job (2 PUBs, 4096 shots)...
+[IBM] Job submitted: dcelctnamn1s73arppr0, classical work proceeding...
+[IBM] Job completed in 29.7s (T_accel=0.00s, residual_wait=29.7s, M=0.0002)
+[IBM] Classical SV estimate: E+=-0.111917, E-=-0.011508
+[IBM] QPU measured: E+=-0.182292, E-=-0.086914
+Iter 0010/10 | E: -0.134603 | Δ: 2.26e-03 | M: 0.0002 | iter= 29.66s | ETA: 0m00s | Path: IBM QPU + Classical SV (async)
+
+[H2-IBM] Final energy : -0.134603 Ha 
+[H2-IBM] Reference FCI : -1.137284 Ha
+[H2-IBM] Absolute error: +1.002681 Ha 
+[H2-IBM] Iterations run: 10
+[H2-IBM] Wall time: 304.69s (includes QPU queue + RTT)
+[H2-IBM] Time/iter: 30.47s
+[H2-IBM] Path: IBM EstimatorV2 (Python)
+
+--- ALL IBM QPU BENCHMARKS COMPLETE ----
+Ranks used : 2
+GPU : True
+Backend : ibm_cloud 
+[Results] Saved to results/a100-sxm4-40gb/ibm/ibm_cloud_20261212_141339.json
+[  305.34s] Log closed

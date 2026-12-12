@@ -1,0 +1,397 @@
+[Make] GPU detected — CUDA acceleration enabled.
+[Make] Running diagnostic trial (simulator, 2 ranks) ...
+docker run --rm \
+  --gpus all \
+  -e BACKEND=simulator \
+  -e USE_GPU=yes \
+  -v "$(pwd)/checkpoints:/workspace/checkpoints" \
+  vqe-mpi-gpu \
+ 	  mpirun --allow-run-as-root -np 2 python3 tests/test_layers_run.py       
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.6.3
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+[    0.00s] Log started
+[    0.00s] Log started
+
+============================================================
+LAYER 1: MPI Bridge
+============================================================
+[Stack] GPU statevector (cuStateVec) available
+[hw] NVIDIA A100-SXM4-40GB (datacenter, 40.0 GB, fp64:fp32≈0.500) | libs: aer-gpu, cuquantum | MPI=1 | backend=custatevec
+[Stack]  Initialized 2 MPI rank(s), GPU=enabled, SV_backend=GPU (cuStateVec), backend='simulator'
+
+============================================================
+LAYER 1: MPI Bridge
+============================================================
+Total MPI ranks: 2
+This rank: 0
+GPU enabled: True
+Backend target: simulator
+MPI Barrier: PASSED
+
+============================================================
+LAYER 2: Problem Preparation
+[LAYER 1] OK
+============================================================
+
+============================================================
+LAYER 2: Problem Preparation
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+============================================================
+Building H2 molecule (smallest possible — fast to prepare) ...
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.1s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.1s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.3s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.3s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.3s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.3s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.3s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.3s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+Pauli terms: 15
+Qubits: 4
+Variational params: 24
+ QASM length: 1194 chars
+
+  First 3 Pauli terms:
+IIII  :  -0.812171
+IIIZ  :  +0.171413
+IIZI  :  -0.223432
+[LAYER 2] OK
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+
+============================================================
+LAYER 3: C++ Dispatcher (single dispatch)
+============================================================
+
+============================================================
+LAYER 4: VQE Loop (H2, 10 iterations)
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+
+============================================================
+LAYER 3: C++ Dispatcher (single dispatch)
+============================================================
+Layer 3 dispatcher.execute() is guarded behind VQE_ALLOW_MEANFIELD=1
+(mean-field approximation, diagnostic-only). Skipping single-dispatch call.
+[LAYER 3] SKIPPED (opt-in guard active)
+
+============================================================
+LAYER 4: VQE Loop (H2, 10 iterations)
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.0s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+Iter 0001/10 | E: -0.033157 | Δ: inf | M: 51.4362 | iter=  0.02s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0002/10 | E: -0.031819 | Δ: 1.34e-03 | M: 270.6968 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0003/10 | E: -0.040953 | Δ: 9.13e-03 | M: 275.6648 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0004/10 | E: -0.039292 | Δ: 1.66e-03 | M: 345.5683 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0005/10 | E: -0.029762 | Δ: 9.53e-03 | M: 279.0785 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 5: Global theta state checkpointed at path checkpoints/checkpoint_iter_0005.npy (every 5 iters, retaining last 50). 
+Iter 0006/10 | E: -0.035997 | Δ: 6.23e-03 | M: 14.9609 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0007/10 | E: -0.043747 | Δ: 7.75e-03 | M: 282.6270 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0008/10 | E: -0.064530 | Δ: 2.08e-02 | M: 15.7316 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0009/10 | E: -0.077788 | Δ: 1.33e-02 | M: 16.5418 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0010/10 | E: -0.122285 | Δ: 4.45e-02 | M: 14.8149 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 10: Global theta state checkpointed at path checkpoints/checkpoint_iter_0010.npy (every 5 iters, retaining last 50). 
+
+============================================================
+  Iterations run: 10
+
+Initial energy: -0.033157 Ha
+LAYER 6: Checkpoint Resilience
+============================================================
+Final energy: -0.122285 Ha
+Energy change: -0.089128 Ha
+Wall time: 0.15 s
+Time per iter: 0.01 s
+[LAYER 4] OK
+
+============================================================
+LAYER 6: Checkpoint Resilience
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+Iter 0001/5 | E: -0.031547 | Δ: inf | M: 267.6532 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0002/5 | E: -0.053515 | Δ: 2.20e-02 | M: 17.8909 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0003/5 | E: -0.052094 | Δ: 1.42e-03 | M: 17.1502 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0004/5 | E: -0.049754 | Δ: 2.34e-03 | M: 18.5578 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0005/5 | E: -0.053118 | Δ: 3.36e-03 | M: 350.8161 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 5: Global theta state checkpointed at path checkpoints/_resilience_test/checkpoint_iter_0005.npy (every 5 iters, retaining last 50). 
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+Checkpoint file: checkpoints/_resilience_test/checkpoint_iter_0005.npy
+Saved theta shape: (24,)
+Saved theta[:3]: [ 0.17414633  0.07953331 -0.14807345]
+
+  Restarting from checkpoint... 
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+[RESILIENCE] Loading θ from checkpoints/_resilience_test/checkpoint_iter_0005.npy...
+[RESILIENCE] Resuming SPSA schedle from iteration 5  
+Iter 0006/5 | E: -0.053203 | Δ: inf | M: 16.0747 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0007/5 | E: -0.059960 | Δ: 6.76e-03 | M: 366.0925 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0008/5 | E: -0.076239 | Δ: 1.63e-02 | M: 365.5927 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0009/5 | E: -0.084905 | Δ: 8.67e-03 | M: 347.4038 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0010/5 | E: -0.149472 | Δ: 6.46e-02 | M: 14.9688 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 10: Global theta state checkpointed at path checkpoints/_resilience_test/checkpoint_iter_0010.npy (every 5 iters, retaining last 50). 
+  Pre-checkpoint energy (iter 5): -0.053118 Ha
+
+============================================================
+STRESS TEST: QPU Latency Spiking
+  Post-restart energy  (iter 6): -0.053203 Ha
+  Energy discontinuity: 0.000085 Ha
+============================================================
+Post-restart iterations: 5
+[LAYER 6] OK
+
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+STRESS TEST: QPU Latency Spiking
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.0s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+  [Latency Spike] Rank 1 injecting 1.40s delay
+Iter 0001/10 | E: -0.039468 | Δ: inf | M: 0.0032 | iter=  1.40s | ETA: 0m12s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 0.92s delay
+Iter 0002/10 | E: -0.042068 | Δ: 2.60e-03 | M: 0.0049 | iter=  0.93s | ETA: 0m11s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 0.82s delay
+Iter 0003/10 | E: -0.060385 | Δ: 1.83e-02 | M: 0.0053 | iter=  0.83s | ETA: 0m06s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 1.49s delay
+Iter 0004/10 | E: -0.061165 | Δ: 7.80e-04 | M: 0.0029 | iter=  1.49s | ETA: 0m08s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 1.14s delay
+Iter 0005/10 | E: -0.069034 | Δ: 7.87e-03 | M: 0.0040 | iter=  1.15s | ETA: 0m05s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 5: Global theta state checkpointed at path checkpoints/_stress_latency/checkpoint_iter_0005.npy (every 5 iters, retaining last 50). 
+  [Latency Spike] Rank 1 injecting 1.95s delay
+Iter 0006/10 | E: -0.072629 | Δ: 3.59e-03 | M: 0.0023 | iter=  1.96s | ETA: 0m04s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 1.87s delay
+Iter 0007/10 | E: -0.086435 | Δ: 1.38e-02 | M: 0.0025 | iter=  1.87s | ETA: 0m04s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 0.74s delay
+Iter 0008/10 | E: -0.099306 | Δ: 1.29e-02 | M: 0.0062 | iter=  0.75s | ETA: 0m02s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 1.07s delay
+Iter 0009/10 | E: -0.099035 | Δ: 2.70e-04 | M: 0.0042 | iter=  1.07s | ETA: 0m01s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+  [Latency Spike] Rank 1 injecting 1.37s delay
+Iter 0010/10 | E: -0.116884 | Δ: 1.78e-02 | M: 0.0032 | iter=  1.38s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 10: Global theta state checkpointed at path checkpoints/_stress_latency/checkpoint_iter_0010.npy (every 5 iters, retaining last 50). 
+  Completed 10 iterations in 12.90s under latency spiking
+  Energy range: 0.077416 Ha
+  MPI synchronization maintained across variable-latency ranks
+[STRESS TEST: Latency Spiking] OK
+
+============================================================
+STRESS TEST: Drop-Out Recovery
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+
+============================================================
+STRESS TEST: Drop-Out Recovery
+============================================================
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+Iter 0001/10 | E: -0.036757 | Δ: inf | M: 246.8157 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0002/10 | E: -0.034451 | Δ: 2.31e-03 | M: 383.5597 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0003/10 | E: -0.045015 | Δ: 1.06e-02 | M: 14.2874 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0004/10 | E: -0.029154 | Δ: 1.59e-02 | M: 303.3523 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0005/10 | E: -0.051905 | Δ: 2.28e-02 | M: 390.0052 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 5: Global theta state checkpointed at path checkpoints/_stress_dropout/checkpoint_iter_0005.npy (every 5 iters, retaining last 50). 
+Iter 0006/10 | E: -0.057849 | Δ: 5.94e-03 | M: 15.0605 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0007/10 | E: -0.064292 | Δ: 6.44e-03 | M: 14.3424 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0008/10 | E: -0.060893 | Δ: 3.40e-03 | M: 304.2565 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0009/10 | E: -0.066076 | Δ: 5.18e-03 | M: 15.0314 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0010/10 | E: -0.086044 | Δ: 2.00e-02 | M: 305.0408 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 10: Global theta state checkpointed at path checkpoints/_stress_dropout/checkpoint_iter_0010.npy (every 5 iters, retaining last 50). 
+  Phase 1: 10 iterations, E(5)=-0.051905, E(10)=-0.086044
+  [Crash Simulated] Deleted checkpoints/_stress_dropout/checkpoint_iter_0010.npy — system must recover from iter 5
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] driver.run() -- PySCF electronic structure
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] second_q_op() + JW mapping
+[Chemistry:custom] [+   0.0s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.0s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] Hamiltonian: 15 Pauli terms, 4 qubits
+[Chemistry:custom] [+   0.1s] FCI ground-truth via PySCF
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] build_ansatz(tier=hwe_adaptive, reps=1) -- this is the slow one at high n
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Chemistry:custom] [+   0.1s] QASM3 serialization (24 params, 36 gates)
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Chemistry:custom] [+   0.1s] prepare() complete
+[Chemistry:custom] 15 Pauli terms, 4 qubits, 24 params, reps=1. FCI reference: -1.1373 Ha 
+[Ansatz] HWE (adaptive) (auto) | corr_score=0.342 | off_diag_ratio=0.056
+[Reason] score=0.342 in [0.25, 0.55). Moderate correlation (off_diag_ratio=0.056, zz_frac=0.667). Adaptive HWE with full entanglement recommended.
+[Stack] Precision: fp64 for 4-qubit problem (GPU fits up to ~28 qubits at this precision)
+[RESILIENCE] resume=True: auto-detected latest valid checkpoint checkpoints/_stress_dropout/checkpoint_iter_0005.npy
+[RESILIENCE] Loading θ from checkpoints/_stress_dropout/checkpoint_iter_0005.npy...
+[RESILIENCE] Resuming SPSA schedle from iteration 5  
+Iter 0006/10 | E: -0.062528 | Δ: inf | M: 14.0811 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0007/10 | E: -0.057976 | Δ: 4.55e-03 | M: 14.7078 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0008/10 | E: -0.065825 | Δ: 7.85e-03 | M: 13.9863 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0009/10 | E: -0.070011 | Δ: 4.19e-03 | M: 14.7395 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0010/10 | E: -0.123163 | Δ: 5.32e-02 | M: 15.5562 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 10: Global theta state checkpointed at path checkpoints/_stress_dropout/checkpoint_iter_0010.npy (every 5 iters, retaining last 50). 
+Iter 0011/10 | E: -0.146806 | Δ: 2.36e-02 | M: 15.0629 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0012/10 | E: -0.177184 | Δ: 3.04e-02 | M: 307.6354 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0013/10 | E: -0.279957 | Δ: 1.03e-01 | M: 15.1657 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0014/10 | E: -0.287208 | Δ: 7.25e-03 | M: 302.5716 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+Iter 0015/10 | E: -0.287555 | Δ: 3.47e-04 | M: 14.1460 | iter=  0.01s | ETA: 0m00s | Path: GPU-cuStateVec+cpu-expect MPI-distributed (2 ranks)
+[RESILIENCE] Iteration 15: Global theta state checkpointed at path checkpoints/_stress_dropout/checkpoint_iter_0015.npy (every 5 iters, retaining last 50). 
+  Phase 2: 10 post-recovery iterations, final E=-0.287555
+
+============================================================
+  Recovery successful: resume=True auto-detected and validated the iter-5 checkpoint after the iter-10 checkpoint was deleted, with no explicit path given
+TRIAL RUN SUMMARY
+[STRESS TEST: Drop-Out Recovery] OK
+============================================================
+
+============================================================
+TRIAL RUN SUMMARY
+============================================================
+MPI ranks used: 2
+GPU enabled: True
+Backend: simulator
+Tests passed: 7 / 7
+[PASS] MPI Bridge
+[PASS] Problem Preparation
+[PASS] C++ Dispatcher
+[PASS] VQE Loop
+[PASS] Checkpoint Resilience
+[PASS] Latency Spiking
+[PASS] Drop-Out Recovery
+
+  All layers verified, stack is ready.
+[   16.68s] Log closed
+[   16.58s] Log closed
+exit=0
