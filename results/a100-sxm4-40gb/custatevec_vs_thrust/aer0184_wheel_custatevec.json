@@ -1,0 +1,169 @@
+{
+  "label": "aer0184_wheel_custatevec",
+  "custatevec_requested": true,
+  "qiskit_aer_version": "0.18.4",
+  "qiskit_version": "2.5.2",
+  "python": "3.11.0rc1",
+  "precision": "double",
+  "ansatz": "EfficientSU2(reps=2, entanglement='linear').decompose()",
+  "observable": "sum_i Z_i + 0.5 X_i + 0.25 sum_i Z_i Z_{i+1}",
+  "warmup": 2,
+  "trials": 7,
+  "seed": 42,
+  "rows": [
+    {
+      "num_qubits": 12,
+      "num_params": 72,
+      "num_gates": 94,
+      "wall_s_median": 0.005552453999825957,
+      "wall_s_min": 0.005534303999866097,
+      "wall_s_all": [
+        0.005576203999680729,
+        0.005540704999930313,
+        0.005552453999825957,
+        0.00556868499961638,
+        0.005770509000285529,
+        0.005548184999952355,
+        0.005534303999866097
+      ],
+      "aer_time_taken_s_median": 0.003102986,
+      "expectation_value": 14.404436381983583,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": false
+    },
+    {
+      "num_qubits": 16,
+      "num_params": 96,
+      "num_gates": 126,
+      "wall_s_median": 0.00769966600000771,
+      "wall_s_min": 0.007642995999958657,
+      "wall_s_all": [
+        0.0077050959998814506,
+        0.00769966600000771,
+        0.007681954999952723,
+        0.007642995999958657,
+        0.009021108000069944,
+        0.007689284999742085,
+        0.00801131499974872
+      ],
+      "aer_time_taken_s_median": 0.004616372,
+      "expectation_value": 19.240349742333542,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    },
+    {
+      "num_qubits": 20,
+      "num_params": 120,
+      "num_gates": 158,
+      "wall_s_median": 0.0096651449998717,
+      "wall_s_min": 0.00963564200037581,
+      "wall_s_all": [
+        0.00967455499994685,
+        0.009727946000111842,
+        0.0096651449998717,
+        0.009687225000106992,
+        0.009652943000219238,
+        0.00963564200037581,
+        0.009652914000071178
+      ],
+      "aer_time_taken_s_median": 0.005905543,
+      "expectation_value": 23.9902234931975,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    },
+    {
+      "num_qubits": 22,
+      "num_params": 132,
+      "num_gates": 174,
+      "wall_s_median": 0.014235974999792234,
+      "wall_s_min": 0.014203724000253715,
+      "wall_s_all": [
+        0.01424403600003643,
+        0.014337207000153285,
+        0.014225004999843804,
+        0.014203724000253715,
+        0.014217325000117853,
+        0.01426142600030289,
+        0.014235974999792234
+      ],
+      "aer_time_taken_s_median": 0.010158275,
+      "expectation_value": 26.512631979435596,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    },
+    {
+      "num_qubits": 24,
+      "num_params": 144,
+      "num_gates": 190,
+      "wall_s_median": 0.02899474099967847,
+      "wall_s_min": 0.028931869999723858,
+      "wall_s_all": [
+        0.029024152000147296,
+        0.029049172999748407,
+        0.028967580999960774,
+        0.028953881999768782,
+        0.028931869999723858,
+        0.029018292000273505,
+        0.02899474099967847
+      ],
+      "aer_time_taken_s_median": 0.024609235,
+      "expectation_value": 29.031351247551317,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    },
+    {
+      "num_qubits": 26,
+      "num_params": 156,
+      "num_gates": 206,
+      "wall_s_median": 0.09455187699995804,
+      "wall_s_min": 0.0939564719997179,
+      "wall_s_all": [
+        0.0942858809999052,
+        0.0963674610002272,
+        0.09458952900013173,
+        0.09455187699995804,
+        0.09451764699997511,
+        0.09457600800033106,
+        0.0939564719997179
+      ],
+      "aer_time_taken_s_median": 0.089930906,
+      "expectation_value": 31.28499153834654,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    },
+    {
+      "num_qubits": 28,
+      "num_params": 168,
+      "num_gates": 222,
+      "wall_s_median": 0.35692061500003547,
+      "wall_s_min": 0.3564927140000691,
+      "wall_s_all": [
+        0.3566785479997634,
+        0.357135019999987,
+        0.3576626720000604,
+        0.35692061500003547,
+        0.3564927140000691,
+        0.35711543900015386,
+        0.35662941800001136
+      ],
+      "aer_time_taken_s_median": 0.351933564,
+      "expectation_value": 33.530450823486184,
+      "metadata_cuStateVec_enable": true,
+      "metadata_device": "GPU",
+      "metadata_method": "statevector",
+      "metadata_fusion_applied": true
+    }
+  ]
+}

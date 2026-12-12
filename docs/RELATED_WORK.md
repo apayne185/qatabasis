@@ -32,7 +32,7 @@ Mapping of QatabasisStack:
 | Application | `ChemistryProblem`, `FinanceProblem`, `benchmarks/*.py` |
 | Compilation | Qiskit Nature (JW mapping) + `AnsatzBuilder` (HWE / UCCSD tiers) |
 | Orchestration | `QatabasisStack.run()`, MPI Pauli-term distribution (`hpc_core`) |
-| Runtime | Qiskit Aer statevector (CPU/GPU/cuStateVec), IBM Runtime EstimatorV2 |
+| Runtime | Qiskit Aer statevector (CPU, or GPU with Aer's Thrust kernels), IBM Runtime EstimatorV2 |
 | Hardware Abstraction | `HardwareProfile.detect()`, `_GPU_DATABASE`, `results_slug()` |
 
 Under this taxonomy we are a **thin, opinionated middleware** across all five

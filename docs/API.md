@@ -206,7 +206,8 @@ Probes:
         # 'fp32' | 'fp64' — see docstring for rules
 
     recommend_backend() -> str
-        # 'custatevec' | 'aer_gpu' | 'aer_cpu'
+        # 'aer_gpu' | 'aer_cpu'  ('custatevec' until 2026-12-12; the stack runs
+        # Aer's Thrust GPU kernels, cuStateVec is not enabled)
 
     max_qubits_fit(precision: str = 'fp64', mpi_size: int = 1) -> int
         # Upper bound on qubit count that fits in GPU memory.

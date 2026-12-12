@@ -18,7 +18,7 @@ distributed stack uses (via MoleculeResolver + prepare()), so the
 ansatz object is literally the same code path — no risk of drift
 between the two comparison sides. What still differs is only the
 execution model: serial CPU Statevector here, vs distributed
-MPI + GPU cuStateVec in QatabasisStack.
+MPI + Aer GPU (Thrust kernels) in QatabasisStack.
 """
 import os
 import sys

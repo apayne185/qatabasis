@@ -67,8 +67,10 @@ default when GPU is available, falls back to the old numpy path when:
 - `VQE_LEGACY_EXPECT=1` is set (explicit A/B override)
 
 The path taken is stamped into the per-iter log as
-`GPU-cuStateVec+native-expect` vs `GPU-cuStateVec+cpu-expect` (or
+`GPU-AerThrust+native-expect` vs `GPU-AerThrust+cpu-expect` (or
 `CPU-Statevector` when there's no GPU) so the log is self-diagnosing.
+Logs before 2026-12-12 print `GPU-cuStateVec+...` for the same paths; the
+kernels were always Aer's Thrust kernels (see README, GPU acceleration).
 
 ## Correctness verification (local, CPU)
 
@@ -304,7 +306,7 @@ becomes optional.
 ## Follow-up items unblocked by this fix
 
 - Nsight re-profile: with the GPU-native path, the timeline will show
-  cuStateVec kernels dominating instead of the CPU-side numpy call —
+  Aer GPU (Thrust) kernels dominating instead of the CPU-side numpy call —
   makes the T_accel/T_comm story cleaner.
 - CO2 retry: this fix does NOT solve CO2 (the bandwidth-bound
   expectation at 30q remains the dominant cost), but the reduced

@@ -7,7 +7,7 @@ to know about hardware details.
 
 Researchers override auto-detection via env vars:
   VQE_PRECISION  = auto | fp32 | fp64 | mixed
-  VQE_BACKEND    = auto | cuStateVec | aer_gpu | aer_cpu
+  VQE_BACKEND    = auto | aer_gpu | aer_cpu   (custatevec accepted, maps to aer_gpu)
   USE_GPU        = yes  | no    (existing; takes precedence over detection)
 """
 
@@ -225,11 +225,20 @@ class HardwareProfile:
         return "fp64"
 
     def recommend_backend(self) -> str:
-        """Pick a simulator backend implementation."""
-        if self.override_backend in {"custatevec", "aer_gpu", "aer_cpu"}:
+        """Report the simulator backend implementation the stack will use.
+
+        Returns 'aer_gpu' or 'aer_cpu'. 'custatevec' is no longer returned
+        (it was until 2026-12-12): the stack never passes
+        cuStateVec_enable=True to AerSimulator, and the image's Aer build has
+        no cuStateVec support, so a detected cuQuantum install (e.g. pulled
+        in by pennylane-lightning-gpu) does not change which kernels run.
+        VQE_BACKEND=custatevec is accepted for backward compatibility and
+        maps to 'aer_gpu'. See benchmarks/custatevec_vs_thrust.py.
+        """
+        if self.override_backend == "custatevec":
+            return "aer_gpu" if self.has_aer_gpu else "aer_cpu"
+        if self.override_backend in {"aer_gpu", "aer_cpu"}:
             return self.override_backend
-        if self.has_cuda and self.has_cuquantum and self.has_aer_gpu:
-            return "custatevec"
         if self.has_cuda and self.has_aer_gpu:
             return "aer_gpu"
         return "aer_cpu"

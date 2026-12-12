@@ -79,7 +79,9 @@ def _run_hpchybrid(molecule, max_iters, seed, out_dir):
     _theta, history = stack.vqe_optimize(problem, max_iterations=max_iters, seed=seed)
     wall = time.perf_counter() - t0
 
-    device_label = "gpu-custatevec" if stack._gpu_sv else "cpu"
+    # Was "gpu-custatevec" until 2026-12-12; the stack runs Aer's Thrust
+    # GPU kernels (cuStateVec is not compiled into the image's Aer build).
+    device_label = "gpu-aer-thrust" if stack._gpu_sv else "cpu"
     payload = {
         "baseline_backend": "hpchybrid",
         "device": device_label,

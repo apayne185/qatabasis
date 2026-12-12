@@ -215,7 +215,7 @@ The SPSA classical optimizer is a gradient-free method that estimates the object
 
 GPU acceleration in this stack is a **plug in option**, where the same Python code runs on CPU and GPU paths. GPU availability is autodetected at startup. For the `simulator`/`ibm_cloud` backends (i.e. every published result), the stack picks between:
 
-1. **GPU statevector (cuStateVec)** - When an NVIDIA GPU is detected, the stack uses Qiskit Aer's GPU-accelerated statevector simulator, backed by NVIDIA's cuStateVec library (cuQuantum SDK). All gate operations (CNOT, rotations) run as GPU matrix multiplications while the full statevector resides in GPU memory.
+1. **GPU statevector (Aer GPU, Thrust kernels)** - When an NVIDIA GPU is detected, the stack uses Qiskit Aer's GPU-accelerated statevector simulator, running Aer's own CUDA Thrust kernels. All gate operations (CNOT, rotations) run on the GPU while the full statevector resides in GPU memory. cuStateVec (cuQuantum SDK) is **not** used: the image builds Aer without `AER_ENABLE_CUQUANTUM` and the stack does not pass `cuStateVec_enable=True`. Logs and result JSONs before 2026-12-12 call this path "cuStateVec"; that label was wrong. `benchmarks/custatevec_vs_thrust.py` measures the difference (results in `results/a100-sxm4-40gb/custatevec_vs_thrust/`).
 2. **CPU fallback** —- When no GPU is available, the stack automatically falls back to Qiskit's CPU-based `Statevector` class.
 
 A third path exists but is **not** part of this auto-selection: a custom CUDA Pauli-term kernel (mixed-precision FP32/FP64, one thread per Pauli term) reachable only through the C++ dispatcher (`hpc_core.execute()`), which the `simulator`/`ibm_cloud` backends never call. It's exercised by the Layer 3 diagnostic test only — see the Evaluation Paths table above for why it isn't chemical-accuracy-validated.
@@ -253,8 +253,8 @@ The GPU accelerated experiments used [Lambda Cloud](https://lambdalabs.com/servi
    ```
 5. Verify GPU detection in the output:
    ```
-   [Stack] GPU statevector (cuStateVec) available
-   [Stack] Initialized 4 MPI rank(s), GPU=enabled, SV_backend=GPU (cuStateVec)
+   [Stack] GPU statevector (Aer GPU, Thrust) available
+   [Stack] Initialized 4 MPI rank(s), GPU=enabled, SV_backend=Aer GPU (Thrust)
    ```
 
 The Docker image (`nvidia/cuda:12.6.3-devel-ubuntu22.04` base) builds Qiskit Aer from source with the CUDA thrust backend (`AER_THRUST_BACKEND=CUDA`), so GPU acceleration will work on any NVIDIA GPU with CUDA 12.x driver support. You will need the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html) installed on the host for Docker in order to access the GPU.

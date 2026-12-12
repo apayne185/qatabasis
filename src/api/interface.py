@@ -114,7 +114,11 @@ class QatabasisStack:
                     print(f"Rank {self.rank}: GPU initialization failed, falling back to CPU.  Error: {e}")
                 self.use_gpu = False
 
-        # Test for cuStateVec GPU backend
+        # Test for Aer's GPU statevector backend. The image builds Aer with
+        # AER_THRUST_BACKEND=CUDA only (no AER_ENABLE_CUQUANTUM) and the stack
+        # never passes cuStateVec_enable=True, so GPU work runs on Aer's own
+        # Thrust kernels, not cuStateVec. Labels said "cuStateVec" until
+        # 2026-12-12; see benchmarks/custatevec_vs_thrust.py.
         self._gpu_sv = False
         if self.use_gpu and _AerSimulator is not None:
             try:
@@ -122,10 +126,10 @@ class QatabasisStack:
                 self._gpu_sv = True
                 self._aer_gpu = test_sim
                 if self.rank == 0:
-                    print("[Stack] GPU statevector (cuStateVec) available")
+                    print("[Stack] GPU statevector (Aer GPU, Thrust) available")
             except Exception as e:
                 if self.rank == 0:
-                    print(f"[Stack] GPU requested but cuStateVec unavailable: {e}")
+                    print(f"[Stack] GPU requested but Aer GPU statevector unavailable: {e}")
                     print("[Stack] Falling back to CPU Statevector")
 
         if self.rank == 0:
@@ -133,11 +137,11 @@ class QatabasisStack:
             for n in self.hw.notes:
                 print(f"[hw] note: {n}")
             print(f"[Stack]  Initialized {self.size} MPI rank(s), GPU={'enabled' if self.use_gpu else 'disabled'}, "
-                  f"SV_backend={'GPU (cuStateVec)' if self._gpu_sv else 'CPU (Qiskit)'}, backend='{self.backend}'")
+                  f"SV_backend={'Aer GPU (Thrust)' if self._gpu_sv else 'CPU (Qiskit)'}, backend='{self.backend}'")
 
 
     def _build_statevector(self, bound_circuit):
-        # Build statevector from bound circuit, uses GPU (cuStateVec) if available, else CPU.
+        # Build statevector from bound circuit, uses Aer GPU (Thrust) if available, else CPU.
         #
         # bound_circuit is mutated in place (save_statevector() appended directly,
         # no defensive .copy()) rather than copied -- safe because every call site
@@ -166,7 +170,7 @@ class QatabasisStack:
         # theta_minus, without ever pulling the full 2^n statevector to CPU.
         #
         # Uses Aer's save_expectation_value instruction: Aer builds the SV on
-        # GPU (cuStateVec) and evaluates the Pauli expectation on the SAME
+        # GPU (Aer Thrust kernels) and evaluates the Pauli expectation on the SAME
         # GPU state, returning only the two scalar reals.  The prior code
         # path built the SV, copied it CPU-side via get_statevector, then
         # called SparsePauliOp.expectation_value in numpy -- which is the
@@ -804,7 +808,7 @@ class QatabasisStack:
         masking_metric = (t_accel / t_comm) if t_comm > 1e-9 else 0.0
 
         if self._gpu_sv:
-            sv_type = "GPU-cuStateVec+native-expect" if _use_gpu_expect else "GPU-cuStateVec+cpu-expect"
+            sv_type = "GPU-AerThrust+native-expect" if _use_gpu_expect else "GPU-AerThrust+cpu-expect"
         else:
             sv_type = "CPU-Statevector"
         path = f"{sv_type} MPI-distributed ({self.size} ranks)"
