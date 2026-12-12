@@ -85,3 +85,23 @@ Nov 2026 pass; listed here only so all four known issues live in one place.
 
 - **Do not cite** the `_20260901_*`/`_20260903_*` Lightning files.
 - Full writeup: `results/baseline_comparison_gpuexpect/lightning/README-INVALIDATED.md`.
+
+## 7. GPU-path label "cuStateVec" in all logs/JSONs before 2026-12-12 — wrong label, numbers valid
+
+Every log and result JSON written before 2026-12-12 labels the GPU path
+"cuStateVec": `[Stack] GPU statevector (cuStateVec) available`,
+`SV_backend=GPU (cuStateVec)`, the `GPU-cuStateVec+{native,cpu}-expect`
+path strings, and `"device": "gpu-custatevec"` in
+`results/baseline_comparison*/` JSONs and paper tables. The label was a
+hard-coded string. The image's Aer (0.17.2, built from source with
+`AER_THRUST_BACKEND=CUDA` only) has no cuStateVec support and the stack
+never passed `cuStateVec_enable=True`, so all of these runs used Aer's
+CUDA Thrust kernels.
+
+- **The numbers are still citable.** Only the kernel label is wrong. Read
+  `cuStateVec` / `gpu-custatevec` in these files as "Aer GPU (Thrust)".
+- **Renamed** on branch `fix/gpu-backend-labels` (commit `66af695`):
+  `Aer GPU (Thrust)`, `GPU-AerThrust+...`, `gpu-aer-thrust`.
+- **Evidence and impact:** `results/a100-sxm4-40gb/custatevec_vs_thrust/README.md`
+  on that branch. ⟨H⟩ is identical (3e-14). cuStateVec would be slower at
+  ≤20q and 1.20–1.36x faster at 24–28q.
